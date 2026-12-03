@@ -1,4 +1,4 @@
-'use strict'; var BUNDLE_MAP = [[3, "core/errlog.js"], [52, "core/stats.js"], [133, "core/more.js"], [169, "lib/conjugate.js"], [374, "lib/numbers.js"], [535, "lib/dictation.js"], [606, "content/kana.js"], [653, "content/items.js"], [698, "lib/romaji.js"], [777, "lib/kanaime.js"], [930, "content/items-extra.js"], [974, "core/storage.js"], [1147, "core/srs.js"], [1310, "core/badges.js"], [1393, "core/backup.js"], [1481, "core/speech.js"], [1607, "core/hqvoice.js"], [1694, "core/listen.js"], [1930, "core/stt.js"], [2115, "ui/shell.js"], [2591, "ui/menu.js"], [2789, "ui/home.js"], [2956, "quiz/engine.js"], [3439, "quiz/input.js"], [3549, "quiz/kana.js"], [3636, "quiz/words.js"], [3800, "quiz/loan-conj.js"], [3866, "quiz/sentences.js"], [4009, "quiz/dictation-numbers.js"], [4121, "quiz/flow.js"], [4399, "quiz/speed.js"], [4551, "views/reference.js"], [4627, "views/wordlist.js"], [4795, "views/stats.js"], [4899, "quiz/modes-extra.js"], [4996, "features/shadowing.js"], [5220, "features/dialogue.js"], [5385, "views/grammar-notes.js"], [5434, "views/today.js"], [5534, "core/update.js"], [5586, "quiz/counters.js"], [5931, "quiz/polite.js"], [5978, "quiz/jp-pairs.js"], [6029, "quiz/english-grammar.js"], [6110, "quiz/made-english.js"], [6149, "quiz/hanja.js"], [6377, "quiz/ko-traps.js"], [6483, "quiz/en-traps.js"], [6542, "quiz/kansai.js"], [6579, "features/course.js"], [7483, "ui/sheet.js"], [7513, "features/share-card.js"], [7818, "ui/help.js"], [8151, "play/setup.js"], [8178, "features/sound.js"], [8237, "features/levels.js"], [8358, "play/cards.js"], [8493, "play/stamps.js"], [8673, "play/omikuji.js"], [8802, "play/rain.js"], [9011, "play/match.js"], [9132, "play/vs.js"], [9363, "play/play.js"], [9488, "features/missions.js"], [9571, "features/seasons.js"], [9617, "features/weekly.js"], [9958, "features/level-test.js"], [10189, "features/autoplay.js"], [10374, "views/wrong-notes.js"], [10435, "features/support.js"], [10519, "ui/settings.js"], [10752, "features/travel.js"], [10877, "features/writing.js"], [11037, "features/flashcards.js"], [11162, "features/share-words.js"], [11283, "views/hanja-rules.js"], [11380, "features/signs.js"], [11447, "features/trip.js"], [11588, "features/daily.js"], [11692, "features/share-more.js"], [11843, "views/weak.js"], [11944, "features/ai.js"], [11998, "features/aichat.js"], [12321, "features/diary.js"], [12449, "features/push.js"], [12588, "features/photo.js"], [12716, "features/trial.js"], [12871, "features/gcomp.js"], [12965, "features/yomu.js"], [13116, "features/call.js"], [13490, "features/sync.js"], [13640, "features/league.js"], [13792, "features/habit.js"], [13921, "features/jlpt.js"], [14264, "features/offpack.js"], [14375, "features/phonecheck.js"], [14774, "play/shiritori.js"], [14910, "quiz/anime.js"], [14970, "quiz/clerk.js"], [15032, "features/mycard.js"], [15263, "features/reader.js"], [15416, "ui/welcome.js"], [15508, "features/install.js"], [15630, "features/kanamem.js"], [15732, "ui/search.js"], [15844, "ui/whats-new.js"], [16040, "boot.js"]];
+'use strict'; var BUNDLE_MAP = [[3, "core/errlog.js"], [52, "core/stats.js"], [133, "core/more.js"], [169, "lib/conjugate.js"], [374, "lib/numbers.js"], [535, "lib/dictation.js"], [606, "content/kana.js"], [653, "content/items.js"], [698, "lib/romaji.js"], [777, "lib/pron.js"], [1041, "lib/kanaime.js"], [1194, "content/items-extra.js"], [1238, "core/storage.js"], [1413, "core/srs.js"], [1576, "core/badges.js"], [1659, "core/backup.js"], [1747, "core/speech.js"], [1873, "core/hqvoice.js"], [1960, "core/listen.js"], [2196, "core/stt.js"], [2381, "ui/shell.js"], [2859, "ui/menu.js"], [3059, "ui/home.js"], [3227, "quiz/engine.js"], [3710, "quiz/input.js"], [3820, "quiz/kana.js"], [3907, "quiz/words.js"], [4070, "quiz/loan-conj.js"], [4136, "quiz/sentences.js"], [4279, "quiz/dictation-numbers.js"], [4391, "quiz/flow.js"], [4669, "quiz/speed.js"], [4821, "views/reference.js"], [4897, "views/wordlist.js"], [5065, "views/stats.js"], [5169, "quiz/modes-extra.js"], [5275, "features/shadowing.js"], [5499, "features/dialogue.js"], [5664, "views/grammar-notes.js"], [5713, "views/today.js"], [5813, "core/update.js"], [5865, "quiz/counters.js"], [6210, "quiz/polite.js"], [6257, "quiz/jp-pairs.js"], [6308, "quiz/english-grammar.js"], [6389, "quiz/made-english.js"], [6428, "quiz/hanja.js"], [6656, "quiz/ko-traps.js"], [6762, "quiz/en-traps.js"], [6821, "quiz/kansai.js"], [6858, "features/course.js"], [7762, "ui/sheet.js"], [7792, "features/share-card.js"], [8097, "ui/help.js"], [8431, "play/setup.js"], [8458, "features/sound.js"], [8517, "features/levels.js"], [8638, "play/cards.js"], [8773, "play/stamps.js"], [8953, "play/omikuji.js"], [9082, "play/rain.js"], [9291, "play/match.js"], [9412, "play/vs.js"], [9643, "play/play.js"], [9768, "features/missions.js"], [9851, "features/seasons.js"], [9897, "features/weekly.js"], [10238, "features/level-test.js"], [10469, "features/autoplay.js"], [10654, "views/wrong-notes.js"], [10715, "features/support.js"], [10799, "ui/settings.js"], [11034, "features/travel.js"], [11159, "features/writing.js"], [11319, "features/flashcards.js"], [11444, "features/share-words.js"], [11565, "views/hanja-rules.js"], [11662, "features/signs.js"], [11729, "features/trip.js"], [11870, "features/daily.js"], [11974, "features/share-more.js"], [12125, "views/weak.js"], [12226, "features/ai.js"], [12280, "features/aichat.js"], [12603, "features/diary.js"], [12731, "features/push.js"], [12870, "features/photo.js"], [12998, "features/trial.js"], [13153, "features/gcomp.js"], [13247, "features/yomu.js"], [13398, "features/call.js"], [13772, "features/sync.js"], [13922, "features/league.js"], [14074, "features/habit.js"], [14203, "features/jlpt.js"], [14546, "features/offpack.js"], [14657, "features/phonecheck.js"], [15056, "play/shiritori.js"], [15192, "quiz/anime.js"], [15252, "quiz/clerk.js"], [15314, "features/mycard.js"], [15545, "features/reader.js"], [15698, "ui/welcome.js"], [15790, "features/install.js"], [15912, "features/kanamem.js"], [16014, "features/core.js"], [16239, "ui/search.js"], [16351, "ui/whats-new.js"], [16559, "boot.js"]];
 "use strict";
 const ERRLOG = { sent: new Set(), n: 0 };
 function reportError(msg, src, stack) {
@@ -774,6 +774,270 @@ let IDX = null;
 onMore(() => IDX = null);
 
 "use strict";
+const prRo = () => S.set.prRo !== false, prKo = () => S.set.prKo !== false;
+const prOn = () => typeof S !== "undefined" && S.lang === "ja" && (prRo() || prKo());
+const PR_OFF = new Set(["kana", "kconf", "kspeed", "kwrite", "chart", "shiri", "rain", "match", "cards", "jd"]);
+const KO_V = {
+  eu: "ㅡ",
+  a: "ㅏ",
+  i: "ㅣ",
+  u: "ㅜ",
+  e: "ㅔ",
+  o: "ㅗ",
+  ya: "ㅑ",
+  yu: "ㅠ",
+  yo: "ㅛ",
+  wa: "ㅘ",
+  wi: "ㅟ",
+  we: "ㅞ",
+  wo: "ㅝ",
+  ye: "ㅖ"
+};
+const KO_C = {
+  "": "ㅇ",
+  k: "ㅋ",
+  g: "ㄱ",
+  s: "ㅅ",
+  z: "ㅈ",
+  t: "ㅌ",
+  d: "ㄷ",
+  n: "ㄴ",
+  h: "ㅎ",
+  b: "ㅂ",
+  p: "ㅍ",
+  m: "ㅁ",
+  r: "ㄹ",
+  j: "ㅈ",
+  ch: "ㅊ",
+  ts: "ㅊ",
+  f: "ㅎ",
+  v: "ㅂ"
+};
+const KO_MAP = (() => {
+  const m = {};
+  const rows = {
+    "": "あいうえお",
+    k: "かきくけこ",
+    g: "がぎぐげご",
+    s: "さしすせそ",
+    z: "ざじずぜぞ",
+    t: "たちつてと",
+    d: "だぢづでど",
+    n: "なにぬねの",
+    h: "はひふへほ",
+    b: "ばびぶべぼ",
+    p: "ぱぴぷぺぽ",
+    m: "まみむめも",
+    r: "らりるれろ"
+  };
+  const V = ["a", "i", "u", "e", "o"];
+  for (const [c, row] of Object.entries(rows)) [...row].forEach((k, i) => m[k] = [c, V[i]]);
+  Object.assign(m, {
+    し: ["s", "i"],
+    じ: ["j", "i"],
+    ち: ["ch", "i"],
+    つ: ["ts", "eu"],
+    ぢ: ["j", "i"],
+    づ: ["z", "eu"],
+    ふ: ["h", "u"],
+    ず: ["z", "eu"],
+    す: ["s", "eu"],
+    や: ["", "ya"],
+    ゆ: ["", "yu"],
+    よ: ["", "yo"],
+    わ: ["", "wa"],
+    を: ["", "o"],
+    ゔ: ["b", "u"],
+    ぁ: ["", "a"],
+    ぃ: ["", "i"],
+    ぅ: ["", "u"],
+    ぇ: ["", "e"],
+    ぉ: ["", "o"]
+  });
+  const Y = { ゃ: "ya", ゅ: "yu", ょ: "yo" };
+  for (const k of "きぎしじちぢにひびぴみり")
+    for (const [s, v] of Object.entries(Y)) {
+      const c = m[k][0];
+      m[k + s] = c === "s" ? ["s", v] : c === "j" || c === "ch" ? [c, v.slice(1)] : [c, v];
+    }
+  Object.assign(m, {
+    ふぁ: ["h", "wa"],
+    ふぃ: ["p", "i"],
+    ふぇ: ["p", "e"],
+    ふぉ: ["p", "o"],
+    てぃ: ["t", "i"],
+    でぃ: ["d", "i"],
+    とぅ: ["t", "u"],
+    どぅ: ["d", "u"],
+    うぃ: ["", "wi"],
+    うぇ: ["", "we"],
+    うぉ: ["", "wo"],
+    しぇ: ["s", "ye"],
+    じぇ: ["j", "e"],
+    ちぇ: ["ch", "e"],
+    いぇ: ["", "ye"],
+    つぁ: ["ch", "a"],
+    ゔぁ: ["b", "a"],
+    ゔぃ: ["b", "i"],
+    ゔぇ: ["b", "e"],
+    ゔぉ: ["b", "o"]
+  });
+  return m;
+})();
+const KO_CHO = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ", KO_JUNG = "ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ", KO_JONG = " ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ";
+const koSyl = (c, v, f = " ") => String.fromCharCode(44032 + (KO_CHO.indexOf(c) * 21 + KO_JUNG.indexOf(v)) * 28 + KO_JONG.indexOf(f));
+const koAddFinal = (s, f) => {
+  const ch = s.slice(-1), code = ch.charCodeAt(0) - 44032;
+  if (code < 0 || code > 11171 || code % 28) return s + (f === "ㅇ" ? "응" : f === "ㅁ" ? "음" : f === "ㄴ" ? "은" : "");
+  return s.slice(0, -1) + String.fromCharCode(ch.charCodeAt(0) + KO_JONG.indexOf(f));
+};
+const KO_SPECIAL = { は: "와", へ: "에", を: "오", では: "데와", には: "니와", とは: "토와", こんにちは: "콘니치와", こんばんは: "콤방와" };
+const KO_PUNCT = { "。": ".", "、": ",", "？": "?", "！": "!", "…": "…", "〜": "~" };
+const koLong = (prevV, kana) => !!prevV && (kana === "あ" && /a$/.test(prevV) || kana === "い" && /[ie]$/.test(prevV) || kana === "う" && /[uo]$/.test(prevV) || kana === "え" && /e$/.test(prevV) || kana === "お" && /o$/.test(prevV));
+function kanaKoWord(w) {
+  w = toHira(w);
+  if (KO_SPECIAL[w]) return KO_SPECIAL[w];
+  const noLongEnd = /おもう$|おう$/.test(w);
+  let out = "", prevV = "", soku = false, i = 0;
+  while (i < w.length) {
+    const two = w.substr(i, 2), one = w[i];
+    let cv = null, step = 1;
+    if (KO_MAP[two] && /[ゃゅょぁぃぅぇぉ]/.test(two[1])) {
+      cv = KO_MAP[two];
+      step = 2;
+    } else if (KO_MAP[one]) cv = KO_MAP[one];
+    if (one === "っ") {
+      soku = true;
+      i++;
+      continue;
+    }
+    if (one === "ん") {
+      const nx = KO_MAP[w.substr(i + 1, 2)] || KO_MAP[w[i + 1]];
+      const c2 = nx ? nx[0] : "";
+      out = koAddFinal(out, /^[mbp]$/.test(c2) ? "ㅁ" : /^(t|d|n|s|z|r|ch|j|ts)$/.test(c2) ? "ㄴ" : "ㅇ");
+      prevV = "";
+      i++;
+      continue;
+    }
+    if (one === "ー") {
+      out += "-";
+      i++;
+      continue;
+    }
+    if (!cv) {
+      out += KO_PUNCT[one] ?? (/[ぁ-ゖ]/.test(one) ? "" : one);
+      prevV = "";
+      i++;
+      continue;
+    }
+    if (step === 1 && !soku && cv[0] === "" && koLong(prevV, one) && !(noLongEnd && i === w.length - 1)) {
+      out += "-";
+      prevV = "";
+      i++;
+      continue;
+    }
+    if (soku) {
+      out = out ? koAddFinal(out, "ㅅ") : out;
+      soku = false;
+    }
+    const [c, v] = cv;
+    out += koSyl(KO_C[c] || "ㅇ", KO_V[v] || "ㅡ");
+    prevV = v;
+    i += step;
+  }
+  return out;
+}
+function kanaKo(str) {
+  return String(str || "").replace(/[「」『』]/g, "").trim().split(/\s+/).map((tok) => {
+    const m = tok.match(/^(.*?)([。、？！…]*)$/);
+    return kanaKoWord(m[1]) + m[2].replace(/./g, (c) => KO_PUNCT[c] || "");
+  }).join(" ").replace(/\s+([.,?!])/g, "$1");
+}
+function pronHTML(reading, showKana) {
+  if (!prOn() || !reading) return "";
+  const r = String(reading).trim();
+  const parts = [];
+  if (showKana) parts.push(`<span class="pr-kana" lang="ja">${esc(r)}</span>`);
+  if (prRo()) parts.push(`<span class="pr-ro">${esc(romaji(r))}</span>`);
+  if (prKo()) parts.push(`<span class="pr-ko">${esc(kanaKo(r))}</span>`);
+  return parts.join("");
+}
+const PR_KANA_ONLY = /^[ぁ-ゖァ-ヺー・。、？！…「」『』〜～\s　]+$/;
+const PR_HAS_KANA = /[ぁ-ゖァ-ヺ]/;
+const PR_KANJI = /[一-鿿々〆]/;
+const PR_SKIP = "input,textarea,select,[data-nopr],.pron,#lsLive,.ime-bar,.kmem-card,.kmem-line,.gojuon,svg";
+const prText = (el) => {
+  let t = "";
+  for (const n of el.childNodes) if (!(n.nodeType === 1 && n.classList.contains("pron"))) t += n.textContent;
+  return t.trim();
+};
+const prFlat = (t) => t.replace(/[\s　。、？！…「」]/g, "");
+function prTwin(el, t) {
+  const par = el.parentElement;
+  if (!par) return false;
+  const f = prFlat(t);
+  for (const o of par.querySelectorAll("[lang=ja]")) {
+    if (o === el || o.closest(".pron") || el.contains(o) || o.contains(el)) continue;
+    const ot = prText(o);
+    if (ot !== t && /\s/.test(ot) && prFlat(ot) === f) return true;
+  }
+  return false;
+}
+function pronFill(root) {
+  if (!document.body) return;
+  const on = prOn() && !PR_OFF.has(typeof activeMod === "function" ? activeMod() : null);
+  if (!on) {
+    document.querySelectorAll(".pron[data-auto]").forEach((p) => p.remove());
+    return;
+  }
+  for (const el of (root || document.body).querySelectorAll("[lang=ja]")) {
+    if (el.querySelector("[lang=ja]:not(.pr-kana)") || el.closest(PR_SKIP)) continue;
+    const t = prText(el);
+    const rd = el.dataset.rd;
+    let reading = "";
+    if (rd) reading = rd;
+    else if (t && PR_KANA_ONLY.test(t) && PR_HAS_KANA.test(t) && !prTwin(el, t)) reading = t;
+    const mine = el.querySelector(":scope > .pron[data-auto]");
+    if (!reading) {
+      if (mine) mine.remove();
+      continue;
+    }
+    const key = (prRo() ? "r" : "") + (prKo() ? "k" : "") + "|" + reading;
+    if (mine && mine.dataset.k === key) continue;
+    const showKana = !!rd && PR_KANJI.test(t) && !el.hasAttribute("data-rd-hide");
+    const p = mine || document.createElement("span");
+    p.className = "pron";
+    p.dataset.auto = "1";
+    p.dataset.k = key;
+    p.lang = "ko";
+    p.innerHTML = pronHTML(reading, showKana);
+    if (!mine) el.appendChild(p);
+  }
+}
+let prQueued = false;
+function pronRefresh() {
+  if (prQueued) return;
+  prQueued = true;
+  requestAnimationFrame(() => {
+    prQueued = false;
+    try {
+      pronFill();
+    } catch (e) {
+    }
+  });
+}
+if (typeof MutationObserver !== "undefined" && document.body) {
+  new MutationObserver((muts) => {
+    const ours = (n) => n.nodeType === 1 && n.classList.contains("pron");
+    if (muts.every(
+      (m) => m.type === "childList" && [...m.addedNodes, ...m.removedNodes].every(ours) || m.type === "attributes" && ours(m.target)
+    ))
+      return;
+    pronRefresh();
+  }).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["hidden", "data-rd"] });
+}
+
+"use strict";
 const IME_T = (() => {
   const t = {};
   const row = (c, ks) => ks.split(" ").forEach((k, i) => k !== "_" && (t[c + "aiueo"[i]] = k));
@@ -994,6 +1258,8 @@ const DEF = {
     autoSpeak: true,
     slow: false,
     kanji: true,
+    prRo: true,
+    prKo: true,
     wans: "type",
     goal: 20,
     theme: "auto",
@@ -2159,7 +2425,7 @@ const OLD_TAB = { kana: "learn", word: "learn", sent: "learn", listen: "talk", e
 const MENU = {
   learn: [
     ["문자", ["kana", "kwrite", "kconf", "kanji"]],
-    ["단어", ["word", "flash", "conj", "cnt", "loan"]],
+    ["단어", ["core", "word", "flash", "conj", "cnt", "loan"]],
     ["문장", ["sent", "jb", "part", "gram", "pol"]],
     ["읽기", ["yomu"]],
     ["한국인 맞춤", ["gcomp", "hj", "hjw", "hjr", "kpart", "wasei"]],
@@ -2224,6 +2490,7 @@ const MODE_LABEL = {
   kansai: "간사이벤",
   anime: "애니·드라마 표현",
   clerk: "점원 말 알아듣기",
+  core: "기초 단어 1000",
   weak: "약점 리포트",
   kpart: "조사 함정",
   koexp: "한국어 표현",
@@ -2333,6 +2600,7 @@ const LISTEN = new Set(["jl", "el"]);
 const DICT = new Set(["jd", "ed"]);
 const NUMS = new Set(["jn", "enn"]);
 const JA_MODS = new Set([
+  "core",
   "clerk",
   "anime",
   "jlpt",
@@ -2636,6 +2904,7 @@ const MENU_DESC = {
   kansai: "오사카 사투리 おおきに·なんでやねん",
   anime: "やばい·マジで·推し 진짜 들리는 말",
   clerk: "袋はご利用ですか? 계산대에서 듣는 말",
+  core: "가나 다음엔 이것부터 · 하루 20개씩 50단계",
   jdlg: "상황별 대화를 직접 주고받기",
   jl: "듣고 맞는 문장 고르기",
   jd: "듣고 그대로 받아쓰기",
@@ -2681,6 +2950,7 @@ const MENU_DESC = {
   elist: "단어 찾기·내 단어 추가·공유"
 };
 const NEW_MODS = new Set([
+  "core",
   "clerk",
   "anime",
   "jlpt",
@@ -2909,6 +3179,7 @@ function renderHome() {
     ${goalHomeHTML()}
     ${bk ? `<ul class="todo">${bk}</ul>` : ""}
     ${courseLineHTML()}
+    ${coreHomeHTML()}
     ${pinsHomeHTML()}
     <details class="home-more"><summary>오늘 할 일 · 복습 · 미션 자세히</summary>${todoHTML(true)}</details>
     <details class="home-more"><summary>레벨 · 이벤트 · 주간 리포트</summary>${levelHTML()}${seasonBannerHTML()}${weeklyHomeHTML()}</details>
@@ -3679,7 +3950,7 @@ function wordOptions(q, all, mode, lang) {
 function optsHTML(r, attr = "data-wopt") {
   return `<div class="opts">${r.order.map((o, i) => {
     const st = r.answered ? o.ok ? "ok" : i === r.chosen ? "ng" : "dim" : "";
-    return `<button type="button" class="opt" ${attr}="${i}" ${st ? `data-state="${st}"` : ""} ${r.answered ? 'aria-disabled="true"' : ""}><span class="n">${i + 1}</span><span class="${o.cls}" ${o.lang ? `lang="${o.lang}"` : ""}>${esc(o.t)}</span>${r.answered && o.sub ? `<span class="tr ${o.subCls || ""}" ${o.subLang ? `lang="${o.subLang}"` : ""}>${esc(o.sub)}</span>` : ""}</button>`;
+    return `<button type="button" class="opt" ${attr}="${i}" ${st ? `data-state="${st}"` : ""} ${r.answered ? 'aria-disabled="true"' : ""}><span class="n">${i + 1}</span><span class="${o.cls}" ${o.lang ? `lang="${o.lang}"` : ""} ${o.rd || o.lang === "ja" && o.subLang === "ja" && o.sub ? `data-rd="${esc(o.rd || o.sub)}"` : ""}>${esc(o.t)}</span>${r.answered && o.sub ? `<span class="tr ${o.subCls || ""}" ${o.subLang ? `lang="${o.subLang}"` : ""}>${esc(o.sub)}</span>` : ""}</button>`;
   }).join("")}</div>
     <div class="sub-actions"><button type="button" class="btn quiet" data-act="skip">${r.answered ? "다음" : "모르겠어요"}</button></div>`;
 }
@@ -3693,14 +3964,13 @@ function wordReading(q) {
   const parts = [];
   if (disp !== q.r) parts.push(`<span class="jp" lang="ja">${esc(q.r)}</span>`);
   if (!S.set.kanji && q.w !== q.r) parts.push(`<span class="jp" lang="ja">${esc(q.w)}</span>`);
-  parts.push(`<span class="mono">${romaji(q.r)}</span>`);
   return parts.join("") + spkBtn(q.r);
 }
 function showWord(mod, q, card, zone, r, focus) {
   const disp = S.set.kanji ? q.w : q.r;
   const open = r.revealed || r.answered;
   card.innerHTML = `<span class="cat">${esc(catName(CATS, q.cats.find((c) => S.word.cats.includes(c)) || q.cats[0]))}</span><button type="button" class="qbtn" data-act="reveal" aria-expanded="${!!open}" aria-label="읽는 법 보기">?</button>
-    <div class="tz wide"><span class="word" lang="ja" style="font-size:${wordSize(disp)}px">${esc(disp)}</span></div>
+    <div class="tz wide"><span class="word" lang="ja" data-rd="${esc(q.r)}" style="font-size:${wordSize(disp)}px">${esc(disp)}</span></div>
     <div class="reading" id="rd" ${open ? "" : "hidden"}>${wordReading(q)}</div>${MARKS}`;
   if (S.set.wans === "choice") {
     if (!r.order) r.order = wordOptions(q, WORDS, "ko", "ja");
@@ -3712,9 +3982,9 @@ function showWord(mod, q, card, zone, r, focus) {
   prepInput(zone, r, focus);
 }
 function wordInfoJP(q) {
-  return `<div class="fb-line"><span class="jp" lang="ja">${esc(q.w)}</span>${q.w !== q.r ? `<span class="jp" lang="ja" style="font-size:17px">${esc(q.r)}</span>` : ""}<span class="mono">${romaji(q.r)}</span>${spkBtn(q.r)}</div>
+  return `<div class="fb-line"><span class="jp" lang="ja">${esc(q.w)}</span>${q.w !== q.r ? `<span class="jp" lang="ja" style="font-size:17px">${esc(q.r)}</span>` : ""}${spkBtn(q.r)}</div>
     <p class="fb-sub">뜻: ${q.m.map(esc).join(", ")}${q.n ? ` · ${esc(q.n)}` : ""}</p>
-    ${q.ex ? `<div class="ex"><p class="ex-jp" lang="ja">${markWord(q.ex, [q.w, q.r])}</p><p class="ex-rd" lang="ja">${esc(q.exr)}</p><p class="ex-ro mono">${esc(romaji(q.exr))}</p><p class="ex-ko">${esc(q.exko)}</p>${spkBtn(q.ex, "예문 듣기")}</div>` : ""}
+    ${q.ex ? `<div class="ex"><p class="ex-jp" lang="ja">${markWord(q.ex, [q.w, q.r])}</p><p class="ex-rd" lang="ja">${esc(q.exr)}</p><p class="ex-ko">${esc(q.exko)}</p>${spkBtn(q.ex, "예문 듣기")}</div>` : ""}
     <div>${favBtn(q.key)}</div>`;
 }
 function checkWord(val, skip) {
@@ -3813,7 +4083,7 @@ function checkLoan(i, skip) {
   if (r.answered) return;
   if (!skip) r.chosen = i;
   const ok = !skip && r.order[i].ok;
-  const info = `<div class="fb-line"><span class="jp" lang="ja">${q.k}</span><span class="mono">${romaji(q.k)}</span>${spkBtn(q.k)}</div><p class="fb-sub"><span class="en" style="font-size:17px;color:var(--ink)">${esc(q.en)}</span> · ${esc(q.ko)}</p>${q.note ? `<p class="fb-sub">${esc(q.note)}</p>` : ""}`;
+  const info = `<div class="fb-line"><span class="jp" lang="ja">${q.k}</span>${spkBtn(q.k)}</div><p class="fb-sub"><span class="en" style="font-size:17px;color:var(--ink)">${esc(q.en)}</span> · ${esc(q.ko)}</p>${q.note ? `<p class="fb-sub">${esc(q.note)}</p>` : ""}`;
   finish("loan", q, ok, skip ? "" : r.order[i].t, resultBody(ok, skip, "", info));
   document.getElementById("zone").innerHTML = optsHTML(r);
   if (S.set.autoSpeak) speak(q.k);
@@ -3841,7 +4111,7 @@ function showConj(mod, q, card, zone, r) {
     }));
   }
   const vd = disp(q.v);
-  card.innerHTML = `<span class="cat">동사 활용</span><div class="tz wide" style="min-height:96px"><span class="big-word" lang="ja" style="font-size:${Math.min(56, wordSize(vd))}px">${esc(vd)}</span></div><p class="cap">${kanji && q.v.w !== q.v.r ? esc(q.v.r) + " · " : ""}${esc(q.v.m[0])}</p><span class="target">${FORMS[q.form]}</span>${MARKS}`;
+  card.innerHTML = `<span class="cat">동사 활용</span><div class="tz wide" style="min-height:96px"><span class="big-word" lang="ja" ${kanji && q.v.w !== q.v.r ? `data-rd="${esc(q.v.r)}"` : ""} style="font-size:${Math.min(56, wordSize(vd))}px">${esc(vd)}</span></div><p class="cap">${kanji && q.v.w !== q.v.r ? esc(q.v.r) + " · " : ""}${esc(q.v.m[0])}</p><span class="target">${FORMS[q.form]}</span>${MARKS}`;
   zone.dataset.type = "conj";
   zone.innerHTML = optsHTML(r);
 }
@@ -3853,9 +4123,9 @@ function checkConj(i, skip) {
   const g = verbGroup(q.v.w, q.v.r);
   const tbl = Object.keys(FORMS).filter((f) => conjugate(q.v, f)).map((f) => {
     const c = conjugate(q.v, f);
-    return `<span class="${f === q.form ? "cur" : ""}">${FORM_SHORT[f]}</span><span class="jp ${f === q.form ? "cur" : ""}" lang="ja">${esc(c.w)}${c.w !== c.r ? ` <small style="color:var(--muted)">${esc(c.r)}</small>` : ""}</span>`;
+    return `<span class="${f === q.form ? "cur" : ""}">${FORM_SHORT[f]}</span><span class="jp ${f === q.form ? "cur" : ""}" lang="ja" data-rd="${esc(c.r)}" data-rd-hide>${esc(c.w)}${c.w !== c.r ? ` <small style="color:var(--muted)">${esc(c.r)}</small>` : ""}</span>`;
   }).join("");
-  const info = `<div class="fb-line"><span class="jp" lang="ja">${esc(q.right.w)}</span>${q.right.w !== q.right.r ? `<span class="jp" lang="ja" style="font-size:17px">${esc(q.right.r)}</span>` : ""}<span class="mono">${romaji(q.right.r)}</span>${spkBtn(q.right.r)}</div><p class="fb-sub">${GROUP_NAME[g]}</p><div class="form-tbl">${tbl}</div>`;
+  const info = `<div class="fb-line"><span class="jp" lang="ja">${esc(q.right.w)}</span>${q.right.w !== q.right.r ? `<span class="jp" lang="ja" style="font-size:17px">${esc(q.right.r)}</span>` : ""}${spkBtn(q.right.r)}</div><p class="fb-sub">${GROUP_NAME[g]}</p><div class="form-tbl">${tbl}</div>`;
   finish("conj", q, ok, skip ? "" : r.order[i].t, resultBody(ok, skip, "", info));
   document.getElementById("zone").innerHTML = optsHTML(r);
   if (S.set.autoSpeak) speak(q.right.r);
@@ -3865,7 +4135,7 @@ function checkConj(i, skip) {
 "use strict";
 function choiceItems(mod, q) {
   if (mod === "sent") return [{ t: q.a[0], rd: q.a[1], ko: q.k, ok: true }, ...q.d.map((d) => ({ t: d[0], rd: d[1], ko: d[2], ok: false }))];
-  if (mod === "jl") return [{ t: q.k, ko: q.a[0], ok: true }, ...q.d.map((d) => ({ t: d[2], ko: d[0], ok: false }))];
+  if (mod === "jl") return [{ t: q.k, ko: q.a[0], rd: q.a[1], ok: true }, ...q.d.map((d) => ({ t: d[2], ko: d[0], rd: d[1], ok: false }))];
   if (mod === "es") return [{ t: q.a, ko: q.k, ok: true }, ...q.d.map((d) => ({ t: d[0], ko: d[1], ok: false }))];
   return [{ t: q.k, ko: q.a, ok: true }, ...q.d.map((d) => ({ t: d[1], ko: d[0], ok: false }))];
 }
@@ -3877,33 +4147,33 @@ function showChoice(mod, q, card, zone, r) {
   const open = r.revealed || r.answered;
   const lang = modLang(mod);
   if (mod === "sent")
-    card.innerHTML = `<span class="cat">${SCENES[q.sc] || ""} · 한국어 → 일본어</span>${S.set.kanji ? `<button type="button" class="qbtn" data-act="reveal" aria-expanded="${!!open}" aria-label="보기 읽는 법">?</button>` : ""}<p class="ko">${esc(q.k)}</p><p class="cap">알맞은 일본어를 고르세요</p>`;
+    card.innerHTML = `<span class="cat">${SCENES[q.sc] || ""} · 한국어 → 일본어</span>${S.set.kanji && !prOn() ? `<button type="button" class="qbtn" data-act="reveal" aria-expanded="${!!open}" aria-label="보기 읽는 법">?</button>` : ""}<p class="ko">${esc(q.k)}</p><p class="cap">알맞은 일본어를 고르세요</p>`;
   else if (mod === "es")
     card.innerHTML = `<span class="cat">${SCENES[q.sc] || ""} · 한국어 → 영어</span><p class="ko">${esc(q.k)}</p><p class="cap">알맞은 영어 문장을 고르세요</p>`;
   else
-    card.innerHTML = `<span class="cat">${SCENES[q.sc] || ""} · 듣기</span>${playBox(r.answered ? lang === "ja" ? `<p class="ko" lang="ja" style="font-family:var(--f-jp);font-weight:500">${q.a[0]}</p>` : `<p class="ko en" lang="en">${esc(q.a)}</p>` : "")}<p class="cap">들은 문장의 뜻을 고르세요</p>`;
+    card.innerHTML = `<span class="cat">${SCENES[q.sc] || ""} · 듣기</span>${playBox(r.answered ? lang === "ja" ? `<p class="ko" lang="ja" data-rd="${esc(q.a[1])}" style="font-family:var(--f-jp);font-weight:500">${q.a[0]}</p>` : `<p class="ko en" lang="en">${esc(q.a)}</p>` : "")}<p class="cap">들은 문장의 뜻을 고르세요</p>`;
   zone.dataset.type = mod;
   zone.innerHTML = `<div class="opts">${r.order.map((o, i) => {
     const st = r.answered ? o.ok ? "ok" : i === r.chosen ? "ng" : "dim" : "";
     const hid = r.answered ? "" : "hidden";
     let main, sub = "", tr;
     if (mod === "sent") {
-      main = `<span class="jp" lang="ja">${S.set.kanji ? o.t : o.rd}</span>`;
-      if (S.set.kanji) sub = `<span class="rd" lang="ja" ${open ? "" : "hidden"}>${o.rd}</span>`;
+      main = `<span class="jp" lang="ja" ${S.set.kanji && prOn() ? `data-rd="${o.rd}"` : ""}>${S.set.kanji ? o.t : o.rd}</span>`;
+      if (S.set.kanji && !prOn()) sub = `<span class="rd" lang="ja" ${open ? "" : "hidden"}>${o.rd}</span>`;
       tr = `<span class="tr" ${hid}>${esc(o.ko)}</span>`;
     } else if (mod === "es") {
       main = `<span class="en" lang="en">${esc(o.t)}</span>`;
       tr = `<span class="tr" ${hid}>${esc(o.ko)}</span>`;
     } else {
       main = `<span class="ko-opt">${esc(o.t)}</span>`;
-      tr = lang === "ja" ? `<span class="tr jp" lang="ja" ${hid}>${esc(o.ko)}</span>` : `<span class="tr en" lang="en" ${hid}>${esc(o.ko)}</span>`;
+      tr = lang === "ja" ? `<span class="tr jp" lang="ja" ${o.rd ? `data-rd="${esc(o.rd)}"` : ""} ${hid}>${esc(o.ko)}</span>` : `<span class="tr en" lang="en" ${hid}>${esc(o.ko)}</span>`;
     }
     return `<button type="button" class="opt" data-opt="${i}" ${st ? `data-state="${st}"` : ""} ${r.answered ? 'aria-disabled="true"' : ""}><span class="n">${i + 1}</span>${main}${sub}${tr}</button>`;
   }).join("")}</div>`;
   if (LISTEN.has(mod) && fresh && !r.answered) speak(sentText(mod, q), lang);
 }
 function sentFeedback(mod, q) {
-  return modLang(mod) === "ja" ? `<p class="fb-big" lang="ja">${q.a[0]}</p><p class="fb-sub" lang="ja" style="font-family:var(--f-jp);font-size:16px">${q.a[1]}</p><p class="fb-sub mono">${esc(romaji(q.a[1]))}</p><p class="fb-sub">${esc(q.k)}</p><div>${spkBtn(q.a[0], "문장 듣기")}</div>` : `<p class="fb-big en" lang="en">${esc(q.a)}</p><p class="fb-sub">${esc(q.k)}</p><div>${spkBtn(q.a, "문장 듣기", "en")}</div>`;
+  return modLang(mod) === "ja" ? `<p class="fb-big" lang="ja">${q.a[0]}</p><p class="fb-sub" lang="ja" style="font-family:var(--f-jp);font-size:16px">${q.a[1]}</p><p class="fb-sub">${esc(q.k)}</p><div>${spkBtn(q.a[0], "문장 듣기")}</div>` : `<p class="fb-big en" lang="en">${esc(q.a)}</p><p class="fb-sub">${esc(q.k)}</p><div>${spkBtn(q.a, "문장 듣기", "en")}</div>`;
 }
 function checkChoice(mod, i) {
   const r = R[mod], q = r.qs[r.i];
@@ -3976,7 +4246,7 @@ function showBuild(mod, q, card, zone, r) {
   zone.dataset.type = "build";
   const st = r.answered ? r.lastOk ? "ok" : "ng" : "";
   const byId = (id) => r.bank.find((b) => b.id === id);
-  zone.innerHTML = `<div class="build"><div class="build-line" id="bline" ${st ? `data-state="${st}"` : ""}>${r.built.map((id, pos) => `<button type="button" class="blk ${cls}" data-u="${pos}" lang="${lg}">${esc(disp(byId(id)))}</button>`).join("")}</div><div class="bank">${r.bank.map((x) => `<button type="button" class="blk ${cls}${r.built.includes(x.id) ? " used" : ""}" data-b="${x.id}" lang="${lg}">${esc(disp(x))}</button>`).join("")}</div>
+  zone.innerHTML = `<div class="build"><div class="build-line" id="bline" ${st ? `data-state="${st}"` : ""}>${r.built.map((id, pos) => `<button type="button" class="blk ${cls}" data-u="${pos}" lang="${lg}">${esc(disp(byId(id)))}</button>`).join("")}</div><div class="bank">${r.bank.map((x) => `<button type="button" class="blk ${cls}${r.built.includes(x.id) ? " used" : ""}" data-b="${x.id}" lang="${lg}" ${jp && S.set.kanji && x.r && x.r !== x.k ? `data-rd="${esc(x.r)}"` : ""}>${esc(disp(x))}</button>`).join("")}</div>
     ${r.answered ? "" : `<div class="row"><button type="button" class="btn" data-act="bclear">다시 놓기</button><button type="button" class="btn primary" data-act="bcheck">확인</button></div>`}
     <div class="sub-actions"><button type="button" class="btn quiet" data-act="skip">${r.answered ? "다음" : "모르겠어요"}</button></div></div>`;
 }
@@ -4089,7 +4359,7 @@ function checkNumQ(mod, val, skip) {
   const res = skip ? false : checkNum(q, val);
   if (res === null) return;
   const ja = mod === "jn";
-  const info = `<p class="fb-big ${ja ? "" : "en"}" ${ja ? 'lang="ja"' : 'lang="en"'}>${esc(q.show)}</p><p class="fb-sub ${ja ? "" : "en"}" ${ja ? 'lang="ja" style="font-family:var(--f-jp);font-size:16px"' : ""}>${esc(q.read)}</p>${ja ? `<p class="fb-sub mono">${esc(romaji(q.read))}</p>` : ""}<div>${spkBtn(q.say, "다시 듣기", ja ? "ja" : "en")}</div>`;
+  const info = `<p class="fb-big ${ja ? "" : "en"}" ${ja ? 'lang="ja"' : 'lang="en"'}>${esc(q.show)}</p><p class="fb-sub ${ja ? "" : "en"}" ${ja ? 'lang="ja" style="font-family:var(--f-jp);font-size:16px"' : ""}>${esc(q.read)}</p><div>${spkBtn(q.say, "다시 듣기", ja ? "ja" : "en")}</div>`;
   finish(mod, q, res, (val || "").trim(), resultBody(res, skip, (val || "").trim(), info));
   const inp = document.getElementById("ans");
   if (inp) inp.dataset.state = res ? "ok" : "ng";
@@ -4671,7 +4941,7 @@ function renderWordList(lang) {
       (w) => `<div class="wl-i" data-key="${esc(w.key)}" data-st="${itemStatus(w.key)}">
       <button class="wl-main" data-open><span class="w ${ja ? "jp" : "en"}" lang="${lang}">${esc(w.w)}</span>${ja && w.w !== w.r ? `<span class="s jp" lang="ja">${esc(w.r)}</span>` : ""}<span class="s">${esc(w.m.join(", "))}</span>${ja && (w.lvl === 4 || w.lvl === 3) ? `<span class="lv-tag">N${w.lvl}</span>` : !ja && w.lvl === 2 ? '<span class="lv-tag">중급</span>' : ""}</button>
       <button class="star" data-star aria-pressed="${!!S.fav[w.key]}" aria-label="즐겨찾기">${S.fav[w.key] ? "★" : "☆"}</button>
-      <div class="wl-ex" hidden>${ja ? `<span class="mono s">${romaji(w.r)}</span>` : ""}${w.ex ? ja ? `<span class="ex-jp" lang="ja" style="font-size:16px">${markWord(w.ex, [w.w, w.r])}</span><span class="ex-rd" lang="ja">${esc(w.exr)}</span><span class="ex-ko">${esc(w.exko)}</span>` : `<span class="ex-en" lang="en" style="font-size:16px">${markWord(w.ex, [w.w, ...w.alt], true)}</span><span class="ex-ko">${esc(w.exko)}</span>` : ""}
+      <div class="wl-ex" hidden>${w.ex ? ja ? `<span class="ex-jp" lang="ja" style="font-size:16px">${markWord(w.ex, [w.w, w.r])}</span><span class="ex-rd" lang="ja">${esc(w.exr)}</span><span class="ex-ko">${esc(w.exko)}</span>` : `<span class="ex-en" lang="en" style="font-size:16px">${markWord(w.ex, [w.w, ...w.alt], true)}</span><span class="ex-ko">${esc(w.exko)}</span>` : ""}
         <div class="row" style="margin-top:4px">${w.ex ? spkBtn(w.ex, "예문 듣기", lang) : ""}${w.mine ? `<button class="spk" data-del>삭제</button>` : ""}</div></div></div>`
     ).join("");
   };
@@ -4940,21 +5210,30 @@ function showPart(mod, q, card, zone, r) {
   zone.dataset.type = "part";
   zone.innerHTML = optsHTML(r);
 }
-INFO.part = (q) => `<p class="fb-big" lang="ja">${partSentence({ ...q }, true)}</p><p class="fb-sub" lang="ja" style="font-family:var(--f-jp);font-size:16px">${esc(q.a[1])}</p><p class="fb-sub mono">${esc(romaji(q.a[1]))}</p><p class="fb-sub"><b class="jp" style="color:var(--ink)">${q.p}</b> · ${esc(PART_EXP[q.p])}</p><div>${spkBtn(q.a[0], "문장 듣기")}</div>`;
+INFO.part = (q) => `<p class="fb-big" lang="ja">${partSentence({ ...q }, true)}</p><p class="fb-sub" lang="ja" style="font-family:var(--f-jp);font-size:16px">${esc(q.a[1])}</p><p class="fb-sub"><b class="jp" style="color:var(--ink)">${q.p}</b> · ${esc(PART_EXP[q.p])}</p><div>${spkBtn(q.a[0], "문장 듣기")}</div>`;
 SPEAKQ.part = (q) => [q.a[0], "ja"];
 function showGram(mod, q, card, zone, r) {
   const kj = S.set.kanji;
   if (!r.order)
     r.order = shuffle([
-      { t: kj ? q.a[0] : q.a[1], ok: true, cls: "jp", lang: "ja", sub: (kj ? q.a[1] + " · " : "") + q.k, subCls: "", subLang: "" },
-      ...q.d.map((d) => ({ t: kj ? d[0] : d[1], ok: false, cls: "jp", lang: "ja", sub: (kj ? d[1] + " · " : "") + d[2] }))
+      {
+        t: kj ? q.a[0] : q.a[1],
+        rd: kj ? q.a[1] : "",
+        ok: true,
+        cls: "jp",
+        lang: "ja",
+        sub: (kj ? q.a[1] + " · " : "") + q.k,
+        subCls: "",
+        subLang: ""
+      },
+      ...q.d.map((d) => ({ t: kj ? d[0] : d[1], rd: kj ? d[1] : "", ok: false, cls: "jp", lang: "ja", sub: (kj ? d[1] + " · " : "") + d[2] }))
     ]);
   card.innerHTML = `<span class="cat">문법 · <span class="jp">${esc(q.g.p)}</span></span><p class="ko">${esc(q.k)}</p><p class="cap">${esc(q.g.name)} 표현을 써서 알맞은 일본어를 고르세요</p>${MARKS}`;
   zone.dataset.type = "gram";
   zone.innerHTML = optsHTML(r);
 }
-const gramBox = (g) => `<div class="ex"><p><b class="jp">${esc(g.p)}</b> · ${esc(g.name)}</p><p class="fb-sub">${esc(g.form)}</p><p class="fb-sub" style="color:var(--ink)">${esc(g.exp)}</p>${g.ex.map((e) => `<p class="ex-jp" lang="ja">${esc(e[0])}</p><p class="ex-ko">${esc(e[2])}</p>`).join("")}</div>`;
-INFO.gram = (q) => `<p class="fb-big" lang="ja">${esc(q.a[0])}</p><p class="fb-sub" lang="ja" style="font-family:var(--f-jp);font-size:16px">${esc(q.a[1])}</p><p class="fb-sub mono">${esc(romaji(q.a[1]))}</p><div>${spkBtn(q.a[0], "문장 듣기")}</div>${gramBox(q.g)}`;
+const gramBox = (g) => `<div class="ex"><p><b class="jp">${esc(g.p)}</b> · ${esc(g.name)}</p><p class="fb-sub">${esc(g.form)}</p><p class="fb-sub" style="color:var(--ink)">${esc(g.exp)}</p>${g.ex.map((e) => `<p class="ex-jp" lang="ja" data-rd="${esc(e[1])}">${esc(e[0])}</p><p class="ex-ko">${esc(e[2])}</p>`).join("")}</div>`;
+INFO.gram = (q) => `<p class="fb-big" lang="ja">${esc(q.a[0])}</p><p class="fb-sub" lang="ja" style="font-family:var(--f-jp);font-size:16px">${esc(q.a[1])}</p><div>${spkBtn(q.a[0], "문장 듣기")}</div>${gramBox(q.g)}`;
 SPEAKQ.gram = (q) => [q.a[0], "ja"];
 function showIrr(mod, q, card, zone, r) {
   const right = q.form === "past" ? q.p : q.pp;
@@ -5198,7 +5477,7 @@ function showShadow(mod, q, card, zone, r) {
     }
     REC.err = "";
   }
-  card.innerHTML = `<span class="cat">${SCENES[q.sc] || ""} · 따라 말하기</span>${ja ? `<p class="fb-big" lang="ja" style="text-align:center;margin-top:26px">${esc(q.a[0])}</p><p class="cap" lang="ja" style="font-family:var(--f-jp);font-size:15px">${esc(q.a[1])}</p><p class="cap mono">${esc(romaji(q.a[1]))}</p>` : `<p class="ko en" lang="en">${esc(q.a)}</p>`}<p class="cap">${esc(q.k)}</p>${playBox()}`;
+  card.innerHTML = `<span class="cat">${SCENES[q.sc] || ""} · 따라 말하기</span>${ja ? `<p class="fb-big" lang="ja" style="text-align:center;margin-top:26px">${esc(q.a[0])}</p><p class="cap" lang="ja" style="font-family:var(--f-jp);font-size:15px">${esc(q.a[1])}</p>` : `<p class="ko en" lang="en">${esc(q.a)}</p>`}<p class="cap">${esc(q.k)}</p>${playBox()}`;
   zone.dataset.type = "shadow";
   zone.innerHTML = shadowZone(r);
   if (fresh) speak(ja ? q.a[0] : q.a, ja ? "ja" : "en");
@@ -5531,7 +5810,7 @@ function renderToday() {
 }
 
 "use strict";
-const APP_VERSION = "20261021083554";
+const APP_VERSION = "20261203143708";
 function checkUpdate() {
   if (APP_VERSION.startsWith("__")) return;
   try {
@@ -5923,7 +6202,7 @@ function cntTable(q) {
   return `<div class="cnt-tbl">${d.r.map((rd, n) => n === 0 && d.id === "つ" ? "" : `<span class="${n === q.n ? "cur" : ""}"><b class="jp" lang="ja">${cDisp(d, n)}</b><span class="jp" lang="ja">${rd.split("/")[0]}</span></span>`).join("")}</div>
     <p class="fb-sub"><b class="jp" style="color:var(--ink)">${d.id}</b> · ${esc(d.desc)}을 셀 때${d.nouns[0][0] ? ` (예: ${d.nouns.map((n) => `<span class="jp" lang="ja">${n[0]}</span> ${n[1]}`).join(", ")})` : ""}</p>`;
 }
-INFO.cnt = (q) => `<div class="fb-line"><span class="jp" lang="ja">${esc(q.disp)}</span><span class="jp" lang="ja" style="font-size:19px">${esc(q.ok.join(" / "))}</span><span class="mono">${romaji(q.ok[0])}</span>${spkBtn(q.ok[0])}</div>${cntTable(q)}`;
+INFO.cnt = (q) => `<div class="fb-line"><span class="jp" lang="ja">${esc(q.disp)}</span><span class="jp" lang="ja" style="font-size:19px">${esc(q.ok.join(" / "))}</span>${spkBtn(q.ok[0])}</div>${cntTable(q)}`;
 SPEAKQ.cnt = (q) => [q.ok[0], "ja"];
 AUTO.cnt = 1700;
 
@@ -5959,8 +6238,8 @@ function showPol(mod, q, card, zone, r) {
     ]);
   }
   const open = r.revealed || r.answered;
-  card.innerHTML = `<span class="cat">${p2c ? "존댓말 → 반말" : "반말 → 존댓말"}</span>${kj ? `<button type="button" class="qbtn" data-act="reveal" aria-expanded="${!!open}" aria-label="읽는 법 보기">?</button>` : ""}
-    <p class="fb-big" lang="ja" style="text-align:center;margin-top:26px">${esc(kj ? src.w : src.r)}</p><p class="cap rd" id="rd" lang="ja" style="font-family:var(--f-jp);font-size:15px" ${open && kj ? "" : "hidden"}>${esc(src.r)}</p><p class="cap">${esc(src.k)}</p>
+  card.innerHTML = `<span class="cat">${p2c ? "존댓말 → 반말" : "반말 → 존댓말"}</span>${kj && !prOn() ? `<button type="button" class="qbtn" data-act="reveal" aria-expanded="${!!open}" aria-label="읽는 법 보기">?</button>` : ""}
+    <p class="fb-big" lang="ja" ${kj ? `data-rd="${esc(src.r)}"` : ""} style="text-align:center;margin-top:26px">${esc(kj ? src.w : src.r)}</p><p class="cap rd" id="rd" lang="ja" style="font-family:var(--f-jp);font-size:15px" ${open && kj ? "" : "hidden"}>${esc(src.r)}</p><p class="cap">${esc(src.k)}</p>
     <span class="target">${p2c ? "친구에게 반말로 하면?" : "윗사람에게 존댓말로 하면?"}</span>${MARKS}`;
   zone.dataset.type = "pol";
   zone.innerHTML = optsHTML(r);
@@ -5968,7 +6247,7 @@ function showPol(mod, q, card, zone, r) {
 INFO.pol = (q) => {
   const p2c = q.dir === "p2c";
   const t = p2c ? { w: q.c, r: q.cr, k: q.kc } : { w: q.p, r: q.pr, k: q.kp };
-  return `<p class="fb-big" lang="ja">${esc(t.w)}</p><p class="fb-sub" lang="ja" style="font-family:var(--f-jp);font-size:16px">${esc(t.r)}</p><p class="fb-sub mono">${esc(romaji(t.r))}</p><p class="fb-sub">${esc(t.k)}</p><div>${spkBtn(t.w, "문장 듣기")}</div>
+  return `<p class="fb-big" lang="ja">${esc(t.w)}</p><p class="fb-sub" lang="ja" style="font-family:var(--f-jp);font-size:16px">${esc(t.r)}</p><p class="fb-sub">${esc(t.k)}</p><div>${spkBtn(t.w, "문장 듣기")}</div>
   <div class="ex"><p style="margin:0"><b>${esc(q.n || "")}</b></p><div class="form-tbl"><span>존댓말</span><span class="jp" lang="ja">${esc(q.p)}</span><span>반말</span><span class="jp" lang="ja">${esc(q.c)}</span></div></div>`;
 };
 SPEAKQ.pol = (q) => [q.dir === "p2c" ? q.c : q.p, "ja"];
@@ -7836,6 +8115,7 @@ const MODE_HELP = {
   aichat: "AI가 점원·친구 역할을 맡아 실제처럼 대화해요. 힌트와 대화 후 첨삭도 받을 수 있어요.",
   eaichat: "AI가 점원·친구 역할을 맡아 실제처럼 대화해요. 힌트와 대화 후 첨삭도 받을 수 있어요.",
   kansai: "오사카·교토에서 자주 듣는 사투리(간사이벤)의 뜻을 맞히고 표준어와 비교해요.",
+  core: "가나를 다 외웠다면 여기서 시작하세요. 자주 쓰는 단어 1000개를 순서대로 하루 20개씩(50단계) 외워요. ① 단어 보기로 소리·뜻·예문을 훑고 ② 퀴즈로 확인해요. 틀린 단어는 끝에 한 번 더 나오고, 외운 단어는 때가 되면 복습으로 돌아와요.",
   clerk: "편의점 계산대·식당·숙소에서 점원이 하는 말(袋はご利用ですか, 温めますか…)을 듣고 뜻을 골라요. 맞히면 뭐라고 대답하면 되는지도 알려 줘요.",
   anime: "やばい·マジで·推し처럼 애니·드라마에서 자주 듣는 말의 뜻을 맞혀요. 누구에게 써도 되는지(친구끼리·듣기만 하세요)도 같이 알려 줘요.",
   weak: "연습별·세부 영역별 정답률을 보여 주고, 약한 곳만 골라 바로 연습할 수 있어요.",
@@ -7929,7 +8209,7 @@ function addTip(mod) {
 }
 const TAB_HELP = {
   home: "'오늘 공부 시작' 버튼 하나로 복습 → 코스 → 단어 카드를 이어서 해요. 코스 진행, 고정한 연습도 여기 있어요.",
-  learn: "문자·단어·문장 연습, 짧은 글 읽기, 한국음 한자·조사 함정 같은 한국인 맞춤 연습, JLPT 모의고사",
+  learn: "필수 기초 단어 1000, 문자·단어·문장 연습, 짧은 글 읽기, 한국음 한자·조사 함정 같은 한국인 맞춤 연습, JLPT 모의고사",
   talk: "여행 카드·점원 말 알아듣기·오프라인 팩·메뉴판 읽기, AI 회화·AI 전화·한 줄 일기, 애니·드라마 표현, 듣기·발음 연습",
   play: "친구 리그·친구 대결, しりとり·오미쿠지·카드 뽑기·스탬프 지도·게임",
   ref: "오답 노트·오늘 요약·코스·50음도·단어장·문법 노트·기록",
@@ -7947,13 +8227,13 @@ function helpHTML() {
   return `<div class="sheet-h"><b>사용 안내</b><button type="button" class="icon-btn" data-close aria-label="닫기">${XICON}</button></div>
   <div class="h-scroll">
   <div class="h-quick"><button type="button" class="btn primary" data-h="tour">튜토리얼 다시 보기</button><button type="button" class="btn" data-h="course">30일 코스 보기</button></div>
-  ${sec("start", "처음이라면 이렇게 시작하세요", `<ol class="steps"><li>이미 조금 안다면 <b>레벨 테스트</b>(20문제)로 시작할 날을 추천받아요. 처음이라면 홈의 <b>오늘 공부 시작</b>을 누르세요. 코스 1일차부터 알아서 이어져요. 하루 15~20분이면 충분해요.</li><li>하루 목표(기본 20문제)를 채우면 빨간 동그라미(하나마루)가 생겨요.</li><li>다음 날부터도 <b>오늘 공부 시작</b> 하나면 돼요. 복습할 문제와 코스 다음 분량을 알아서 섞어 줘요.</li><li>아이폰이라면 <b>홈 화면에 추가</b>해서 앱처럼 쓰세요. (아래 '설치·업데이트' 참고)</li></ol><p>설정(목표·효과음·테마·백업)은 맨 위 <b>톱니바퀴</b> 버튼에 있어요.</p>`, true)}
+  ${sec("start", "처음이라면 이렇게 시작하세요", `<ol class="steps"><li>이미 조금 안다면 <b>레벨 테스트</b>(20문제)로 시작할 날을 추천받아요. 처음이라면 홈의 <b>오늘 공부 시작</b>을 누르세요. 코스 1일차부터 알아서 이어져요. 하루 15~20분이면 충분해요.</li>${S.lang === "ja" ? "<li>히라가나·가타카나를 다 외웠다면 <b>배우기 → 기초 단어 1000</b>으로 단어를 외워요. 자주 쓰는 순서대로 하루 20개씩이라 뭐부터 할지 고민할 필요가 없어요.</li>" : ""}<li>하루 목표(기본 20문제)를 채우면 빨간 동그라미(하나마루)가 생겨요.</li><li>다음 날부터도 <b>오늘 공부 시작</b> 하나면 돼요. 복습할 문제와 코스 다음 분량을 알아서 섞어 줘요.</li><li>아이폰이라면 <b>홈 화면에 추가</b>해서 앱처럼 쓰세요. (아래 '설치·업데이트' 참고)</li></ol><p>설정(목표·효과음·테마·백업)은 맨 위 <b>톱니바퀴</b> 버튼에 있어요.</p>`, true)}
   ${sec(
     "screen",
     "화면 구성",
     `<p>맨 위 오른쪽에서 <b>일본어 / 영어</b>를 바꿔요. 기록은 언어별로 따로 쌓여요.</p><p>맨 아래 탭을 누르면 연습 목록이 카드로 나와요. 카드를 누르면 그 연습이 열리고, 왼쪽 위 <b>‹</b>로 목록에 돌아가요. 카드의 <b>☆</b>를 누르면 홈과 목록 맨 위에 고정돼요. 맨 위 <b>돋보기</b>로 단어·문법·표현·간판·한자를 한 번에 찾을 수 있어요.</p><div class="h-tabs">${tabList().map(([t, l]) => `<p><span class="h-m">${l}</span>${esc(TAB_HELP[t] || "")}</p>`).join("")}</div><p>문제 위의 회색 요약 줄을 누르면 범위·방향·표기(한자+가나 / 가나만) 같은 설정이 펼쳐져요.</p>`
   )}
-  ${sec("solve", "문제 푸는 법", `<ul class="h-list"><li><b>?</b> 버튼: 읽는 법이나 힌트를 보여 줘요. 처음엔 숨겨져 있어요.</li><li><b>모르겠어요</b>: 정답을 바로 보여 주고, 그 문제는 나중에 다시 나와요.</li><li><b>맞은 걸로 처리</b>: 직접 쓴 답이 사실상 맞는데 오답 처리됐을 때 눌러요.</li><li><b>문제가 이상해요</b>: 신고 내용이 복사돼요. 카톡으로 앱 만든 사람에게 보내 주세요.</li><li>일본어 입력 문제에는 <b>앱 키패드</b>가 나와요. ゛는 탁점(か→が), ゜는 반탁점(は→ぱ), 小는 작은 글자(つ→っ, や→ゃ)예요.</li><li><b>일본어 자판이 없어도</b> 받아쓰기·AI 회화·AI 전화·일기·내 단어 추가에서 영어 자판으로 소리 나는 대로 치면 가나로 바뀌어요. watashi → わたし, 대문자는 가타카나(KO-HI- → コーヒー), ん은 nn. 입력칸 아래 <b>あ 로마자→가나</b> 버튼으로 끄고 켜요.</li><li>맞히면 자동으로 다음 문제로 넘어가요. 설정(톱니바퀴)에서 끌 수 있어요.</li></ul>`)}
+  ${sec("solve", "문제 푸는 법", `<ul class="h-list"><li><b>?</b> 버튼: 읽는 법이나 힌트를 보여 줘요. 처음엔 숨겨져 있어요.</li>${S.lang === "ja" ? "<li><b>발음 표기</b>: 일본어 아래 작은 글씨로 로마자(gakkou)와 한글 발음[각코-]이 나와요. 한글 발음은 비슷하게 적은 거라 정확한 소리는 🔊로 들어 보세요. 설정에서 끌 수 있어요.</li>" : ""}<li><b>모르겠어요</b>: 정답을 바로 보여 주고, 그 문제는 나중에 다시 나와요.</li><li><b>맞은 걸로 처리</b>: 직접 쓴 답이 사실상 맞는데 오답 처리됐을 때 눌러요.</li><li><b>문제가 이상해요</b>: 신고 내용이 복사돼요. 카톡으로 앱 만든 사람에게 보내 주세요.</li><li>일본어 입력 문제에는 <b>앱 키패드</b>가 나와요. ゛는 탁점(か→が), ゜는 반탁점(は→ぱ), 小는 작은 글자(つ→っ, や→ゃ)예요.</li><li><b>일본어 자판이 없어도</b> 받아쓰기·AI 회화·AI 전화·일기·내 단어 추가에서 영어 자판으로 소리 나는 대로 치면 가나로 바뀌어요. watashi → わたし, 대문자는 가타카나(KO-HI- → コーヒー), ん은 nn. 입력칸 아래 <b>あ 로마자→가나</b> 버튼으로 끄고 켜요.</li><li>맞히면 자동으로 다음 문제로 넘어가요. 설정(톱니바퀴)에서 끌 수 있어요.</li></ul>`)}
   ${sec("modes", "연습 방식 한눈에 보기", modeList)}
   ${sec("review", "복습은 이렇게 돌아가요", `<p>틀린 문제는 바로 다시 나오고, 맞힌 문제는 <b>잊어버릴 때쯤</b> 다시 나와요. 문제마다 얼마나 잘 기억하는지 따져서, 쉽게 맞히는 건 간격이 길게(며칠 → 몇 주 → 몇 달), 자주 틀리는 건 짧게 잡아요.</p><p>홈의 <b>오늘의 복습</b>에 오늘 다시 볼 문제 수가 나와요. 각 연습의 설정에서 '틀린 것만', '오늘 복습'을 고를 수도 있어요.</p><p>두 번 연속 맞히면 '익힘'으로 세요. 자료 탭의 <b>오늘 요약</b>에서 오늘 틀린 문제만 모아 다시 풀 수 있어요.</p>`)}
   ${sec("course", "학습 코스 · 레벨 테스트", `<p>${S.lang === "ja" ? "기초 30일(히라가나 → 가타카나 → 단어·문법 → 상황별 대화), N4 30일(N4 문법·단어·한자, 가능형·의지형), N3 30일(N3 문법·단어·한자)까지 모두 90일 코스예요." : "기초 30일(단어 → 문장 → 불규칙 동사 → 상황별 대화)과 실전 30일(전치사·시제·구동사와 대화), 모두 60일 코스예요."} 하루 2~3개 과제로 이어져요. 과제를 끝까지 풀면 체크되고, 하루치를 다 끝내면 다음 날 과제가 홈에 나와요.</p><p>날짜를 놓쳐도 괜찮아요. 하루에 여러 날치를 해도 되고, 끝낸 과제를 다시 해도 돼요. 일본어와 영어 코스는 따로 진행돼요.</p><p><b>레벨 테스트</b>는 코스 화면이나 설정에서 할 수 있어요. 추천받은 날부터 시작하면 그 앞의 과제는 끝낸 것으로 표시돼요.</p>`)}
@@ -10562,6 +10842,7 @@ function settingsHTML() {
       ${sw("autoNext", "맞히면 자동으로 다음 문제", "문자·단어 연습에 적용")}
       ${hasTTS ? sw("autoSpeak", "답 확인 후 자동 발음", "아이폰 무음 모드에서는 소리가 나지 않아요") + sw("slow", "천천히 발음", "") : ""}
       ${sw("sfx", "효과음", "정답·콤보·레벨 업 소리")}
+      ${S.lang === "ja" ? sw("prRo", "로마자 발음 표기", "일본어 아래에 gakkou처럼 영어 알파벳으로") + sw("prKo", "한글 발음 표기", "일본어 아래에 [각코-]처럼 한글로") : ""}
     </div></section>
     ${pushHTML()}
     ${hasTTS ? voiceHTML() : ""}
@@ -10644,6 +10925,7 @@ function openSettings(section) {
       rerender();
     } else if (b.dataset.sw) {
       S.set[b.dataset.sw] = !S.set[b.dataset.sw];
+      if (/^pr/.test(b.dataset.sw)) pronRefresh();
       save();
       rerender();
     } else if ("setLtest" in b.dataset) {
@@ -11068,12 +11350,12 @@ function fcRender() {
     <div class="fc ${FC.flipped ? "flip" : ""}" id="fcCard" role="button" tabindex="0" aria-label="카드 뒤집기">
       <div class="fc-in">
         <div class="fc-face fc-front">${st ? `<span class="fc-st ${st}">${{ weak: "복습 필요", learn: "연습 중", done: "익힘" }[st]}</span>` : '<span class="fc-st new">새 단어</span>'}
-          <b class="${ja ? "jp" : "en"}" lang="${lang}" style="font-size:${ja ? wordSize(front) : enSize(front)}px">${esc(front)}</b><small>눌러서 뒤집기</small></div>
+          <b class="${ja ? "jp" : "en"}" lang="${lang}" ${ja && front !== w.r ? `data-rd="${esc(w.r)}"` : ""} style="font-size:${ja ? wordSize(front) : enSize(front)}px">${esc(front)}</b><small>눌러서 뒤집기</small></div>
         <div class="fc-face fc-back">
           <b class="${ja ? "jp" : "en"}" lang="${lang}" style="font-size:${Math.min(44, ja ? wordSize(w.w) : enSize(w.w))}px">${esc(w.w)}</b>
-          ${ja && w.w !== w.r ? `<span class="jp" lang="ja" style="font-size:19px">${esc(w.r)}</span>` : ""}${ja ? `<span class="mono">${romaji(w.r)}</span>` : ""}
+          ${ja && w.w !== w.r ? `<span class="jp" lang="ja" style="font-size:19px">${esc(w.r)}</span>` : ""}
           <p class="fc-m">${esc(w.m.join(", "))}</p>
-          ${w.ex ? `<p class="fc-ex ${ja ? "jp" : "en"}" lang="${lang}">${esc(w.ex)}</p><p class="fc-exk">${esc(w.exko || "")}</p>` : ""}
+          ${w.ex ? `<p class="fc-ex ${ja ? "jp" : "en"}" lang="${lang}" ${ja && w.exr ? `data-rd="${esc(w.exr)}"` : ""}>${esc(w.ex)}</p><p class="fc-exk">${esc(w.exko || "")}</p>` : ""}
         </div>
       </div>
     </div>
@@ -14934,15 +15216,15 @@ AUTO.anime = 0;
 CHECK.anime = (v, s) => genericChoice("anime", -1, s);
 SHOWS.anime = (mod, q, card, zone, r) => {
   if (!r.order) r.order = shuffle([q.m, ...q.o].map((t) => ({ t, ok: t === q.m, cls: "", lang: "ko" })));
-  card.innerHTML = `<span class="cat">애니·드라마 · ${esc(q.c)}</span><div class="tz wide"><span class="word" lang="ja" style="font-size:${Math.min(56, wordSize(q.w))}px">${esc(q.w)}</span></div>
+  card.innerHTML = `<span class="cat">애니·드라마 · ${esc(q.c)}</span><div class="tz wide"><span class="word" lang="ja" data-rd="${esc(q.r)}" style="font-size:${Math.min(56, wordSize(q.w))}px">${esc(q.w)}</span></div>
     <p class="cap">${r.answered ? anTone(q) + " · " : ""}무슨 뜻일까요?</p>${MARKS}`;
   zone.dataset.type = "anime";
   zone.innerHTML = optsHTML(r);
 };
-INFO.anime = (q) => `<p class="fb-big"><span class="jp" lang="ja">${esc(q.w)}</span> <span style="font-size:15px">${anTone(q)}</span></p>
+INFO.anime = (q) => `<p class="fb-big"><span class="jp" lang="ja" data-rd="${esc(q.r)}">${esc(q.w)}</span> <span style="font-size:15px">${anTone(q)}</span></p>
    <p class="fb-sub" style="color:var(--ink)"><b>${esc(q.m)}</b>${q.std && q.std !== q.w ? ` · 정중하게/표준: <span class="jp" lang="ja">${esc(q.std)}</span>` : ""}</p>
    <p class="fb-sub">${esc(q.n || "")}</p>
-   ${q.ex ? `<p class="fb-sub jp" lang="ja" style="font-size:17px;color:var(--ink)">${esc(q.ex)}</p><p class="fb-sub">${esc(q.exko || "")}</p>` : ""}
+   ${q.ex ? `<p class="fb-sub jp" lang="ja" data-rd="${esc(q.exr || "")}" style="font-size:17px;color:var(--ink)">${esc(q.ex)}</p><p class="fb-sub">${esc(q.exko || "")}</p>` : ""}
    <div class="row">${spkBtn(q.r, "듣기")}${q.ex ? spkBtn(q.exr.replace(/\s/g, ""), "예문 듣기") : ""}</div>`;
 document.addEventListener("click", (e) => {
   const c = e.target.closest("[data-anc]");
@@ -15004,7 +15286,7 @@ SHOWS.clerk = (mod, q, card, zone, r) => {
   zone.innerHTML = optsHTML(r);
   if (fresh && !r.answered) speak(q.a[0], "ja");
 };
-INFO.clerk = (q) => `<p class="fb-big"><span class="jp" lang="ja">${esc(q.s)}</span></p>
+INFO.clerk = (q) => `<p class="fb-big"><span class="jp" lang="ja" data-rd="${esc(q.r)}">${esc(q.s)}</span></p>
    <p class="fb-sub" style="color:var(--ink)"><b>${esc(q.k)}</b></p>
    <div class="ck-reply"><small>이렇게 대답해요</small><p class="jp" lang="ja">${esc(q.a2)}</p><p class="ck-r" lang="ja">${esc(q.ar)}</p><p class="fb-sub">${esc(q.ak)}</p>${spkBtn(q.ar.replace(/\s/g, ""), "대답 듣기")}</div>
    ${q.n ? `<p class="fb-sub">💡 ${esc(q.n)}</p>` : ""}
@@ -15729,6 +16011,231 @@ document.addEventListener("click", (e) => {
 });
 
 "use strict";
+const CORE_N = 20;
+let CORE_W = null;
+const coreWords = () => {
+  if (CORE_W) return CORE_W;
+  if (typeof CORE_1000 === "undefined") return [];
+  const by = new Map(BASE_JP.map((w) => [w.w + "|" + w.r, w]));
+  CORE_W = CORE_1000.map(([w, r]) => by.get(w + "|" + r)).filter(Boolean);
+  return CORE_W;
+};
+const coreStages = () => Math.ceil(coreWords().length / CORE_N);
+const coreStage = (i) => coreWords().slice(i * CORE_N, (i + 1) * CORE_N);
+const coreS = () => {
+  if (!S.core || typeof S.core !== "object") S.core = { pos: 0, done: {} };
+  if (!S.core.done) S.core.done = {};
+  return S.core;
+};
+const coreReview = () => coreWords().slice(0, coreS().pos * CORE_N).filter((w) => S.stats[w.key] && (isDue(w.key) || isWeak(w.key)));
+const coreKnown = () => coreWords().filter((w) => isDone(w.key)).length;
+const CORE = { view: "home", stage: 0, q: null };
+function coreHomeHTML() {
+  if (S.lang !== "ja" || !coreWords().length) return "";
+  const c = coreS(), n = coreStages();
+  if (c.pos >= n) return "";
+  const rv = coreReview().length;
+  return `<section><button type="button" class="course-line" data-gocore>
+    <span><small>필수 기초 단어 1000${rv ? ` · 복습할 단어 ${rv}개` : ""}</small><b>${c.pos + 1}단계 · ${c.pos * CORE_N + 1}~${Math.min(coreWords().length, (c.pos + 1) * CORE_N)}번 단어</b></span>
+    <span class="cl-bar"><i style="width:${c.pos * 100 / n}%"></i></span><span class="cl-n num">${c.pos}/${n}</span></button></section>`;
+}
+document.addEventListener("click", (e) => {
+  if (e.target.closest && e.target.closest("[data-gocore]")) {
+    CORE.view = "home";
+    startMod("core");
+  }
+});
+function renderCore(mod) {
+  view.innerHTML = `<section class="mod">${modeSeg(mod)}<div id="coreBody" class="core"></div></section>`;
+  bindModes();
+  coreDraw();
+  view.onclick = (e) => {
+    const b = e.target.closest("button");
+    if (!b || b.closest(".modes") || b.dataset.speak !== void 0) return;
+    const a = b.dataset.co;
+    if (!a) return;
+    if (a === "learn" || a === "stage") {
+      CORE.stage = a === "stage" ? +b.dataset.i : coreS().pos;
+      CORE.view = "learn";
+    } else if (a === "quiz") {
+      if (b.dataset.i !== void 0) CORE.stage = +b.dataset.i;
+      return coreQuizStart(coreStage(CORE.stage), CORE.stage);
+    } else if (a === "review") return coreQuizStart(pickN(coreReview(), CORE_N), -1);
+    else if (a === "home") CORE.view = "home";
+    else if (a === "pick") return corePick(+b.dataset.i);
+    else if (a === "next") return coreNext();
+    else if (a === "more") {
+      const box = b.closest(".core-w");
+      box && box.classList.toggle("open");
+      return;
+    }
+    coreDraw();
+    window.scrollTo(0, 0);
+  };
+}
+CUSTOM.core = renderCore;
+function coreDraw() {
+  const box = document.getElementById("coreBody");
+  if (!box) return;
+  if (!coreWords().length) {
+    box.innerHTML = '<div class="empty"><p style="margin:0">단어 목록을 불러오지 못했어요.</p></div>';
+    return;
+  }
+  if (CORE.view === "learn") box.innerHTML = coreLearnHTML();
+  else if (CORE.view === "quiz") box.innerHTML = coreQuizHTML();
+  else if (CORE.view === "done") box.innerHTML = coreDoneHTML();
+  else box.innerHTML = coreHomeViewHTML();
+}
+function coreHomeViewHTML() {
+  const c = coreS(), n = coreStages(), all = coreWords().length, rv = coreReview().length;
+  const cur = Math.min(c.pos, n - 1);
+  const finished = c.pos >= n;
+  const cells = Array.from({ length: n }, (_, i) => {
+    const d = c.done[i];
+    const st = d !== void 0 ? "done" : i === c.pos ? "cur" : i > c.pos ? "later" : "";
+    return `<button type="button" class="core-cell ${st}" data-co="stage" data-i="${i}" aria-label="${i + 1}단계${d !== void 0 ? ` · ${d}/${CORE_N}` : ""}"><b class="num">${i + 1}</b>${d !== void 0 ? `<small>${d >= CORE_N - 2 ? "★" : "✓"}</small>` : ""}</button>`;
+  }).join("");
+  const preview = coreStage(cur).slice(0, 6).map((w) => `<span lang="ja" data-nopr>${esc(S.set.kanji ? w.w : w.r)}</span>`).join("");
+  return `<div class="core-hero">
+      <div class="core-top"><div><small>필수 기초 단어</small><b class="num">${all.toLocaleString()}</b></div><div class="core-stat"><b class="num">${coreKnown()}</b><small>외운 단어</small></div></div>
+      <div class="core-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${c.pos}"><i style="width:${c.pos * 100 / n}%"></i></div>
+      <p class="note" style="margin:0">${finished ? `${n}단계를 모두 끝냈어요! 이제 복습으로 오래 기억해요.` : `${c.pos}/${n}단계 · 자주 쓰는 순서대로 하루 ${CORE_N}개씩`}</p>
+    </div>
+    ${finished ? "" : `<section class="core-today">
+      <div class="ct-h"><small>오늘의 단어</small><b>${cur + 1}단계 · ${cur * CORE_N + 1}~${Math.min(all, (cur + 1) * CORE_N)}번</b></div>
+      <div class="ct-prev jp">${preview}<span>…</span></div>
+      <div class="row"><button type="button" class="btn primary" data-co="learn" style="flex:1">① 단어 보기</button><button type="button" class="btn" data-co="quiz" data-i="${cur}" style="flex:1">② 바로 퀴즈</button></div>
+    </section>`}
+    <section class="core-rv ${rv ? "" : "off"}">
+      <div><b>복습할 단어 ${rv}개</b><small>${rv ? "전에 배운 단어 중 지금 다시 볼 때가 된 것" : c.pos ? "지금은 복습할 단어가 없어요. 잘 기억하고 있어요!" : "단계를 끝내면 외운 단어가 때맞춰 여기로 돌아와요"}</small></div>
+      <button type="button" class="btn ${rv ? "primary" : ""}" data-co="review" ${rv ? "" : "disabled"}>복습하기</button>
+    </section>
+    <h2 class="sec-title">단계 <small class="note">아무 단계나 눌러서 다시 볼 수 있어요</small></h2>
+    <div class="core-grid">${cells}</div>`;
+}
+function coreLearnHTML() {
+  const i = CORE.stage, ws = coreStage(i);
+  const done = coreS().done[i];
+  return `<div class="core-head"><button type="button" class="link" data-co="home">← 기초 단어 1000</button><b>${i + 1}단계 · 단어 보기</b><span class="note">${i * CORE_N + 1}~${i * CORE_N + ws.length}번</span></div>
+    <p class="note" style="margin:4px 0 10px">소리와 뜻을 보면서 한 번씩 읽어 보세요. 다 보면 퀴즈로 확인해요.${done !== void 0 ? ` (지난번 퀴즈 ${done}/${ws.length})` : ""}</p>
+    <ol class="core-list">${ws.map(
+    (w, k) => `<li class="core-w"><span class="cw-n num">${i * CORE_N + k + 1}</span>
+        <div class="cw-main"><b class="jp" lang="ja" ${w.w !== w.r ? `data-rd="${esc(w.r)}"` : ""}>${esc(w.w)}</b><p class="cw-m">${esc(w.m.slice(0, 3).join(", "))}</p>
+          ${w.n ? `<p class="cw-n2">${esc(w.n)}</p>` : ""}
+          ${w.ex ? `<div class="cw-ex"><p class="jp" lang="ja" data-rd="${esc(w.exr)}">${esc(w.ex)}</p><p class="cw-exk">${esc(w.exko || "")}</p></div>` : ""}</div>
+        <div class="cw-act">${hasTTS ? `<button type="button" class="icon-btn spk1" data-speak="${esc(w.r)}" data-lang="ja" aria-label="듣기">${SPK_ICON}</button>` : ""}${w.ex ? `<button type="button" class="link" data-co="more">예문</button>` : ""}</div></li>`
+  ).join("")}</ol>
+    <div class="core-foot"><button type="button" class="btn primary" data-co="quiz" style="width:100%">② 퀴즈로 확인하기 →</button></div>`;
+}
+function coreQuizStart(words, stage) {
+  if (!words.length) return;
+  CORE.q = { stage, list: shuffle(words.slice()), i: 0, first: {}, again: [], picked: null, n: 0, opts: new Map() };
+  CORE.q.base = CORE.q.list.length;
+  CORE.view = "quiz";
+  coreDraw();
+  window.scrollTo(0, 0);
+  coreSay();
+}
+const coreSay = () => {
+  const q = CORE.q;
+  if (q && S.set.autoSpeak && q.list[q.i]) speak(q.list[q.i].r, "ja");
+};
+function coreOpts(w) {
+  const q = CORE.q;
+  if (!q.opts.has(w)) {
+    const m0 = w.m[0];
+    const same = coreWords().filter((x) => x !== w && x.m[0] !== m0 && x.cats[0] === w.cats[0]);
+    const pool = same.length >= 3 ? same : coreWords().filter((x) => x !== w && x.m[0] !== m0);
+    const picks = [];
+    for (const x of shuffle(pool.slice())) {
+      if (picks.length === 3) break;
+      if (!picks.some((p) => p.m[0] === x.m[0])) picks.push(x);
+    }
+    q.opts.set(w, shuffle([w, ...picks].map((x) => ({ t: x.m.slice(0, 2).join(", "), ok: x === w }))));
+  }
+  return q.opts.get(w);
+}
+function coreQuizHTML() {
+  const q = CORE.q, w = q.list[q.i];
+  const opts = coreOpts(w);
+  const ans = q.picked !== null;
+  const firstN = Object.values(q.first).filter(Boolean).length;
+  return `<div class="core-head"><button type="button" class="link" data-co="home">← 그만하기</button><b>${q.stage >= 0 ? `${q.stage + 1}단계 퀴즈` : "복습"}</b><span class="note num">${q.i + (ans ? 1 : 0)} / ${q.list.length + q.again.length}</span></div>
+    <div class="card core-card" data-mark="${ans ? opts[q.picked].ok ? "ok" : "ng" : ""}">
+      <span class="cat">${q.i >= q.base ? "틀린 단어 다시 한 번" : "무슨 뜻일까요?"}</span>
+      <div class="tz wide"><span class="word" lang="ja" ${w.w !== w.r ? `data-rd="${esc(w.r)}"` : ""} style="font-size:${wordSize(S.set.kanji ? w.w : w.r)}px">${esc(S.set.kanji ? w.w : w.r)}</span></div>
+      ${hasTTS ? `<div class="row" style="justify-content:center"><button type="button" class="spk" data-speak="${esc(w.r)}" data-lang="ja">${SPK_ICON}듣기</button></div>` : ""}
+    </div>
+    <div class="opts">${opts.map((o, i) => {
+    const st = ans ? o.ok ? "ok" : i === q.picked ? "ng" : "dim" : "";
+    return `<button type="button" class="opt" data-co="pick" data-i="${i}" ${st ? `data-state="${st}"` : ""} ${ans ? 'aria-disabled="true"' : ""}><span class="n">${i + 1}</span><span class="ko-opt">${esc(o.t)}</span></button>`;
+  }).join("")}</div>
+    ${ans ? `<div class="fb-box ${opts[q.picked].ok ? "ok" : "ng"}"><p class="fb-sub" style="color:var(--ink)"><b>${esc(w.m.join(", "))}</b>${w.n ? ` · ${esc(w.n)}` : ""}</p>
+        ${w.ex ? `<div class="ex"><p class="ex-jp" lang="ja" data-rd="${esc(w.exr)}">${esc(w.ex)}</p><p class="ex-ko">${esc(w.exko || "")}</p>${spkBtn(w.ex, "예문 듣기")}</div>` : ""}</div>
+        <div class="fb-actions"><button type="button" class="btn primary" data-co="next" style="width:100%">${q.i + 1 >= q.list.length && !q.again.length ? "결과 보기" : "다음"}</button></div>` : ""}
+    <p class="note" style="text-align:center">처음에 맞힌 단어 ${firstN}개 · 틀린 단어는 끝에 한 번 더 나와요</p>`;
+}
+function corePick(i) {
+  const q = CORE.q;
+  if (!q || q.picked !== null) return;
+  const w = q.list[q.i], ok = coreOpts(w)[i].ok;
+  q.picked = i;
+  if (q.first[w.key] === void 0) {
+    q.first[w.key] = ok;
+    record(w.key, ok);
+    onAnswer(ok);
+  } else if (ok) sfx("ok");
+  if (!ok) q.again.push(w);
+  coreDraw();
+  if (S.set.autoSpeak && ok && w.ex) speak(w.ex, "ja");
+}
+function coreNext() {
+  const q = CORE.q;
+  if (!q) return;
+  q.picked = null;
+  q.i++;
+  if (q.i >= q.list.length && q.again.length) {
+    q.again.forEach((w) => q.opts.delete(w));
+    q.list = q.list.concat(shuffle(q.again));
+    q.again = [];
+  }
+  if (q.i >= q.list.length) return coreFinish();
+  coreDraw();
+  window.scrollTo(0, 0);
+  coreSay();
+}
+function coreFinish() {
+  const q = CORE.q, c = coreS();
+  const right = Object.values(q.first).filter(Boolean).length, n = Object.keys(q.first).length;
+  q.right = right;
+  q.n = n;
+  if (q.stage >= 0) {
+    c.done[q.stage] = Math.max(c.done[q.stage] || 0, right);
+    if (q.stage === c.pos) c.pos = Math.min(coreStages(), c.pos + 1);
+    statEv("x:core-" + (q.stage + 1));
+  }
+  save();
+  CORE.view = "done";
+  coreDraw();
+  window.scrollTo(0, 0);
+}
+function coreDoneHTML() {
+  const q = CORE.q, c = coreS();
+  const pct = q.n ? q.right / q.n : 0;
+  const missed = q.list.filter((w, i, a) => q.first[w.key] === false && a.indexOf(w) === i);
+  const nextOk = q.stage >= 0 && c.pos < coreStages();
+  return `<div class="core-done">
+      <p class="cd-mark">${pct >= 0.9 ? "🎉" : pct >= 0.7 ? "👏" : "💪"}</p>
+      <b>${q.stage >= 0 ? `${q.stage + 1}단계 끝!` : "복습 끝!"}</b>
+      <p class="num" style="font-size:28px;margin:4px 0">${q.right} / ${q.n}</p>
+      <p class="note">처음에 맞힌 개수예요. 틀린 단어는 다시 풀어서 모두 맞혔어요.${missed.length ? " 아래 단어는 복습에 먼저 나와요." : ""}</p>
+      ${missed.length ? `<div class="cd-miss">${missed.map((w) => `<span><b lang="ja" class="jp">${esc(w.w)}</b><small>${esc(w.m[0])}</small></span>`).join("")}</div>` : ""}
+      <div class="row" style="margin-top:10px">${nextOk ? `<button type="button" class="btn primary" data-co="learn" style="flex:1">다음 단계: ${c.pos + 1}단계 →</button>` : ""}<button type="button" class="btn" data-co="home" style="flex:1">기초 단어 1000 홈</button></div>
+      ${nextOk ? '<p class="note">하루 한 단계(20개)가 적당해요. 내일 복습할 단어와 함께 이어서 해요.</p>' : ""}
+    </div>`;
+}
+
+"use strict";
 let SQ = "";
 const kataToHira = (s) => s.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 96));
 const sNorm = (s) => kataToHira(
@@ -15842,6 +16349,18 @@ document.getElementById("searchBtn").addEventListener("click", openSearch);
 
 "use strict";
 const WHATS_NEW = [
+  {
+    v: 22,
+    ja: true,
+    t: "필수 기초 단어 1000",
+    d: "배우기 → 단어 맨 앞. 가나 다음에 뭘 외울지 고민하지 않게, 자주 쓰는 단어 1000개를 하루 20개씩 50단계로 나눴어요. 홈에서 바로 이어서 할 수 있어요."
+  },
+  {
+    v: 22,
+    ja: true,
+    t: "발음 표기",
+    d: "일본어 아래에 로마자(gakkou)와 한글 발음[각코-]이 나와요. 소리 없이 공부할 때도 읽을 수 있어요. 설정에서 각각 끌 수 있어요."
+  },
   {
     v: 21,
     ja: true,
@@ -16021,7 +16540,7 @@ const WHATS_NEW = [
   { v: 10, t: "플래시카드", d: "배우기 탭. 넘기면서 알아요 / 몰라요만 눌러요." },
   { v: 10, t: "단어장 공유", d: "자료 탭 → 단어장에서 링크로 친구에게 보내요." }
 ];
-const WN_LATEST = 21;
+const WN_LATEST = 22;
 function whatsNew10(since) {
   const ja = S.lang === "ja";
   const items = WHATS_NEW.filter((x) => x.v > (since || 9) && (x.ja === void 0 || x.ja === ja) && (!x.ai || aiOn()));
