@@ -1,5 +1,5 @@
-const CACHE = "hanamaru-20261203143708";
-const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-180.png", "./icon-192.png", "./icon-512.png", "./css/app.css?v=20261203143708", "./js/data-common.js?v=20261203143708", "./js/data-ja.js?v=20261203143708", "./js/data-en.js?v=20261203143708", "./js/data-ja-more.js?v=20261203143708", "./js/data-en-more.js?v=20261203143708", "./js/config.js?v=20261203143708", "./js/app.js?v=20261203143708"];
+const CACHE = "hanamaru-20261208105740";
+const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-180.png", "./icon-192.png", "./icon-512.png", "./css/app.css?v=20261208105740", "./js/data-common.js?v=20261208105740", "./js/data-ja.js?v=20261208105740", "./js/data-en.js?v=20261208105740", "./js/data-ja-more.js?v=20261208105740", "./js/data-en-more.js?v=20261208105740", "./js/config.js?v=20261208105740", "./js/app.js?v=20261208105740"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)));
   self.skipWaiting();

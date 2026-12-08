@@ -1,4 +1,4 @@
-'use strict'; var BUNDLE_MAP = [[3, "core/errlog.js"], [52, "core/stats.js"], [133, "core/more.js"], [169, "lib/conjugate.js"], [374, "lib/numbers.js"], [535, "lib/dictation.js"], [606, "content/kana.js"], [653, "content/items.js"], [698, "lib/romaji.js"], [777, "lib/pron.js"], [1041, "lib/kanaime.js"], [1194, "content/items-extra.js"], [1238, "core/storage.js"], [1413, "core/srs.js"], [1576, "core/badges.js"], [1659, "core/backup.js"], [1747, "core/speech.js"], [1873, "core/hqvoice.js"], [1960, "core/listen.js"], [2196, "core/stt.js"], [2381, "ui/shell.js"], [2859, "ui/menu.js"], [3059, "ui/home.js"], [3227, "quiz/engine.js"], [3710, "quiz/input.js"], [3820, "quiz/kana.js"], [3907, "quiz/words.js"], [4070, "quiz/loan-conj.js"], [4136, "quiz/sentences.js"], [4279, "quiz/dictation-numbers.js"], [4391, "quiz/flow.js"], [4669, "quiz/speed.js"], [4821, "views/reference.js"], [4897, "views/wordlist.js"], [5065, "views/stats.js"], [5169, "quiz/modes-extra.js"], [5275, "features/shadowing.js"], [5499, "features/dialogue.js"], [5664, "views/grammar-notes.js"], [5713, "views/today.js"], [5813, "core/update.js"], [5865, "quiz/counters.js"], [6210, "quiz/polite.js"], [6257, "quiz/jp-pairs.js"], [6308, "quiz/english-grammar.js"], [6389, "quiz/made-english.js"], [6428, "quiz/hanja.js"], [6656, "quiz/ko-traps.js"], [6762, "quiz/en-traps.js"], [6821, "quiz/kansai.js"], [6858, "features/course.js"], [7762, "ui/sheet.js"], [7792, "features/share-card.js"], [8097, "ui/help.js"], [8431, "play/setup.js"], [8458, "features/sound.js"], [8517, "features/levels.js"], [8638, "play/cards.js"], [8773, "play/stamps.js"], [8953, "play/omikuji.js"], [9082, "play/rain.js"], [9291, "play/match.js"], [9412, "play/vs.js"], [9643, "play/play.js"], [9768, "features/missions.js"], [9851, "features/seasons.js"], [9897, "features/weekly.js"], [10238, "features/level-test.js"], [10469, "features/autoplay.js"], [10654, "views/wrong-notes.js"], [10715, "features/support.js"], [10799, "ui/settings.js"], [11034, "features/travel.js"], [11159, "features/writing.js"], [11319, "features/flashcards.js"], [11444, "features/share-words.js"], [11565, "views/hanja-rules.js"], [11662, "features/signs.js"], [11729, "features/trip.js"], [11870, "features/daily.js"], [11974, "features/share-more.js"], [12125, "views/weak.js"], [12226, "features/ai.js"], [12280, "features/aichat.js"], [12603, "features/diary.js"], [12731, "features/push.js"], [12870, "features/photo.js"], [12998, "features/trial.js"], [13153, "features/gcomp.js"], [13247, "features/yomu.js"], [13398, "features/call.js"], [13772, "features/sync.js"], [13922, "features/league.js"], [14074, "features/habit.js"], [14203, "features/jlpt.js"], [14546, "features/offpack.js"], [14657, "features/phonecheck.js"], [15056, "play/shiritori.js"], [15192, "quiz/anime.js"], [15252, "quiz/clerk.js"], [15314, "features/mycard.js"], [15545, "features/reader.js"], [15698, "ui/welcome.js"], [15790, "features/install.js"], [15912, "features/kanamem.js"], [16014, "features/core.js"], [16239, "ui/search.js"], [16351, "ui/whats-new.js"], [16559, "boot.js"]];
+'use strict'; var BUNDLE_MAP = [[3, "core/errlog.js"], [52, "core/stats.js"], [133, "core/more.js"], [169, "lib/conjugate.js"], [374, "lib/numbers.js"], [535, "lib/dictation.js"], [606, "content/kana.js"], [653, "content/items.js"], [698, "lib/romaji.js"], [777, "lib/pron.js"], [1041, "lib/kanaime.js"], [1194, "content/items-extra.js"], [1238, "core/storage.js"], [1413, "core/srs.js"], [1576, "core/badges.js"], [1659, "core/backup.js"], [1747, "core/speech.js"], [1873, "core/hqvoice.js"], [1960, "core/listen.js"], [2196, "core/stt.js"], [2381, "ui/shell.js"], [2859, "ui/menu.js"], [3059, "ui/home.js"], [3227, "quiz/engine.js"], [3710, "quiz/input.js"], [3820, "quiz/kana.js"], [3907, "quiz/words.js"], [4070, "quiz/loan-conj.js"], [4136, "quiz/sentences.js"], [4279, "quiz/dictation-numbers.js"], [4391, "quiz/flow.js"], [4669, "quiz/speed.js"], [4821, "views/reference.js"], [4897, "views/wordlist.js"], [5065, "views/stats.js"], [5169, "quiz/modes-extra.js"], [5275, "features/shadowing.js"], [5499, "features/dialogue.js"], [5664, "views/grammar-notes.js"], [5713, "views/today.js"], [5813, "core/update.js"], [5865, "quiz/counters.js"], [6210, "quiz/polite.js"], [6257, "quiz/jp-pairs.js"], [6308, "quiz/english-grammar.js"], [6389, "quiz/made-english.js"], [6428, "quiz/hanja.js"], [6656, "quiz/ko-traps.js"], [6762, "quiz/en-traps.js"], [6821, "quiz/kansai.js"], [6858, "features/course.js"], [7762, "ui/sheet.js"], [7792, "features/share-card.js"], [8097, "ui/help.js"], [8431, "play/setup.js"], [8458, "features/sound.js"], [8517, "features/levels.js"], [8638, "play/cards.js"], [8773, "play/stamps.js"], [8953, "play/omikuji.js"], [9082, "play/rain.js"], [9291, "play/match.js"], [9412, "play/vs.js"], [9643, "play/play.js"], [9768, "features/missions.js"], [9851, "features/seasons.js"], [9897, "features/weekly.js"], [10238, "features/level-test.js"], [10469, "features/autoplay.js"], [10654, "views/wrong-notes.js"], [10715, "features/support.js"], [10799, "ui/settings.js"], [11034, "features/travel.js"], [11159, "features/writing.js"], [11319, "features/flashcards.js"], [11444, "features/share-words.js"], [11565, "views/hanja-rules.js"], [11662, "features/signs.js"], [11729, "features/trip.js"], [11870, "features/daily.js"], [11974, "features/share-more.js"], [12125, "views/weak.js"], [12226, "features/ai.js"], [12280, "features/aichat.js"], [12603, "features/diary.js"], [12731, "features/push.js"], [12870, "features/photo.js"], [12998, "features/trial.js"], [13153, "features/gcomp.js"], [13247, "features/yomu.js"], [13398, "features/call.js"], [13772, "features/sync.js"], [13922, "features/league.js"], [14074, "features/habit.js"], [14203, "features/jlpt.js"], [14546, "features/offpack.js"], [14657, "features/phonecheck.js"], [15056, "play/shiritori.js"], [15192, "quiz/anime.js"], [15252, "quiz/clerk.js"], [15314, "features/mycard.js"], [15545, "features/reader.js"], [15698, "ui/welcome.js"], [15790, "features/install.js"], [15912, "features/kanamem.js"], [16014, "features/core.js"], [16371, "ui/search.js"], [16483, "ui/whats-new.js"], [16697, "boot.js"]];
 "use strict";
 const ERRLOG = { sent: new Set(), n: 0 };
 function reportError(msg, src, stack) {
@@ -5810,7 +5810,7 @@ function renderToday() {
 }
 
 "use strict";
-const APP_VERSION = "20261203143708";
+const APP_VERSION = "20261208105740";
 function checkUpdate() {
   if (APP_VERSION.startsWith("__")) return;
   try {
@@ -16030,6 +16030,16 @@ const coreS = () => {
 const coreReview = () => coreWords().slice(0, coreS().pos * CORE_N).filter((w) => S.stats[w.key] && (isDue(w.key) || isWeak(w.key)));
 const coreKnown = () => coreWords().filter((w) => isDone(w.key)).length;
 const CORE = { view: "home", stage: 0, q: null };
+const CORE_QT = [
+  ["m", "뜻 고르기", "일본어 보고 뜻"],
+  ["j", "일본어 고르기", "뜻 보고 발음"],
+  ["s", "예문 고르기", "한국어 문장 보고 일본어"],
+  ["w", "직접 쓰기", "뜻 보고 발음 쓰기"]
+];
+const coreQt = () => CORE_QT.some((t) => t[0] === coreS().qt) ? coreS().qt : "m";
+const coreQtHTML = () => `<div class="core-qt" role="group" aria-label="퀴즈 방식">${CORE_QT.map(
+  ([k, l, d]) => `<button type="button" data-co="qt" data-qt="${k}" aria-pressed="${coreQt() === k}"><b>${l}</b><small>${d}</small></button>`
+).join("")}</div>`;
 function coreHomeHTML() {
   if (S.lang !== "ja" || !coreWords().length) return "";
   const c = coreS(), n = coreStages();
@@ -16062,7 +16072,17 @@ function renderCore(mod) {
       return coreQuizStart(coreStage(CORE.stage), CORE.stage);
     } else if (a === "review") return coreQuizStart(pickN(coreReview(), CORE_N), -1);
     else if (a === "home") CORE.view = "home";
-    else if (a === "pick") return corePick(+b.dataset.i);
+    else if (a === "qt") {
+      coreS().qt = b.dataset.qt;
+      save();
+      if (b.dataset.go !== void 0) return coreQuizStart(coreStage(CORE.stage), CORE.stage);
+      return coreDraw();
+    } else if (a === "pick") return corePick(+b.dataset.i);
+    else if (a === "hint") {
+      CORE.q.hint = true;
+      coreDraw();
+      return coreFocus();
+    } else if (a === "giveup") return coreSubmit("");
     else if (a === "next") return coreNext();
     else if (a === "more") {
       const box = b.closest(".core-w");
@@ -16074,6 +16094,16 @@ function renderCore(mod) {
   };
 }
 CUSTOM.core = renderCore;
+document.addEventListener("submit", (e) => {
+  if (!e.target.closest || !e.target.closest("[data-cotype]")) return;
+  e.preventDefault();
+  const v = (document.getElementById("coreIn") || {}).value || "";
+  if (v.trim()) coreSubmit(v);
+});
+const coreFocus = () => setTimeout(() => {
+  const el = document.getElementById("coreIn");
+  if (el) el.focus();
+}, 30);
 function coreDraw() {
   const box = document.getElementById("coreBody");
   if (!box) return;
@@ -16104,6 +16134,7 @@ function coreHomeViewHTML() {
     ${finished ? "" : `<section class="core-today">
       <div class="ct-h"><small>오늘의 단어</small><b>${cur + 1}단계 · ${cur * CORE_N + 1}~${Math.min(all, (cur + 1) * CORE_N)}번</b></div>
       <div class="ct-prev jp">${preview}<span>…</span></div>
+      ${coreQtHTML()}
       <div class="row"><button type="button" class="btn primary" data-co="learn" style="flex:1">① 단어 보기</button><button type="button" class="btn" data-co="quiz" data-i="${cur}" style="flex:1">② 바로 퀴즈</button></div>
     </section>`}
     <section class="core-rv ${rv ? "" : "off"}">
@@ -16125,11 +16156,69 @@ function coreLearnHTML() {
           ${w.ex ? `<div class="cw-ex"><p class="jp" lang="ja" data-rd="${esc(w.exr)}">${esc(w.ex)}</p><p class="cw-exk">${esc(w.exko || "")}</p></div>` : ""}</div>
         <div class="cw-act">${hasTTS ? `<button type="button" class="icon-btn spk1" data-speak="${esc(w.r)}" data-lang="ja" aria-label="듣기">${SPK_ICON}</button>` : ""}${w.ex ? `<button type="button" class="link" data-co="more">예문</button>` : ""}</div></li>`
   ).join("")}</ol>
-    <div class="core-foot"><button type="button" class="btn primary" data-co="quiz" style="width:100%">② 퀴즈로 확인하기 →</button></div>`;
+    <div class="core-foot">${coreQtHTML()}<button type="button" class="btn primary" data-co="quiz" style="width:100%">② 퀴즈로 확인하기 →</button></div>`;
+}
+function coreRo(s, strict) {
+  s = s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z]/g, "");
+  s = s.replace(/tch/g, "qch").replace(/cch/g, "qch").replace(/([bdfghkmprstvwz])\1/g, "q$1").replace(/shi/g, "si").replace(/chi/g, "ti").replace(/tsu/g, "tu").replace(/ji/g, "zi").replace(/jy?/g, "zy").replace(/sh/g, "sy").replace(/ch/g, "ty").replace(/fu/g, "hu").replace(/m(?=[bpm])/g, "n").replace(/^wo$/, "o");
+  if (!strict)
+    s = s.replace(/ou/g, "o").replace(/ei/g, "e").replace(/([aiueo])\1+/g, "$1");
+  return s;
+}
+function coreKo(s) {
+  const CHO = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ", JUNG = "ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ", JONG = " ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ";
+  const C = {
+    ㄱ: "K",
+    ㄲ: "K",
+    ㅋ: "K",
+    ㄷ: "T",
+    ㄸ: "T",
+    ㅌ: "T",
+    ㅂ: "P",
+    ㅃ: "P",
+    ㅍ: "P",
+    ㅈ: "C",
+    ㅉ: "C",
+    ㅊ: "C",
+    ㅅ: "S",
+    ㅆ: "S"
+  };
+  const V = { ㅡ: "ㅜ", ㅐ: "ㅔ", ㅓ: "ㅗ" };
+  const out = [];
+  for (const ch of s.replace(/[-ー~\s.,?!]/g, "")) {
+    const c = ch.charCodeAt(0) - 44032;
+    if (c < 0 || c > 11171) continue;
+    const ci = CHO[Math.floor(c / 588)], vi = JUNG[Math.floor(c % 588 / 28)], fi = JONG[c % 28];
+    const v = V[vi] || vi;
+    const prev = out[out.length - 1];
+    if (ci === "ㅇ" && fi === " " && prev && !prev.f && (prev.v === v || prev.v === "ㅗ" && v === "ㅜ" || prev.v === "ㅔ" && v === "ㅣ"))
+      continue;
+    out.push({ c: C[ci] || ci, v, f: /[ㄴㅁㅇ]/.test(fi) ? "N" : /[ㅅㄷㄱㅂ]/.test(fi) ? "Q" : fi === " " ? "" : fi });
+  }
+  return out.map((x) => x.c + x.v + x.f).join("");
+}
+function coreTyped(inp, w) {
+  const t = String(inp || "").trim();
+  if (!t) return { ok: false };
+  if (t === w.w) return { ok: true, exact: true };
+  if (/[가-힣]/.test(t)) return { ok: coreKo(t) === coreKo(kanaKo(w.r)), exact: false, ko: true };
+  const mine = /[ぁ-ゖァ-ヺ]/.test(t) ? romaji(toHira(t)) : t;
+  const want = romaji(w.r);
+  return { ok: coreRo(mine) === coreRo(want), exact: coreRo(mine, true) === coreRo(want, true) };
+}
+function coreSubmit(v) {
+  const q = CORE.q;
+  if (!q || q.picked !== null) return;
+  const w = q.list[q.i], r = coreTyped(v, w);
+  q.typed = v.trim();
+  q.typedR = r;
+  coreAnswer(w, r.ok, "typed");
 }
 function coreQuizStart(words, stage) {
-  if (!words.length) return;
-  CORE.q = { stage, list: shuffle(words.slice()), i: 0, first: {}, again: [], picked: null, n: 0, opts: new Map() };
+  const qt = coreQt();
+  if (qt === "s") words = words.filter((w) => w.ex && w.exko);
+  if (!words.length) return toast("이 단계에는 예문이 없어요. 다른 방식으로 풀어 보세요.");
+  CORE.q = { stage, qt, list: shuffle(words.slice()), i: 0, first: {}, again: [], picked: null, n: 0, opts: new Map() };
   CORE.q.base = CORE.q.list.length;
   CORE.view = "quiz";
   coreDraw();
@@ -16138,10 +16227,35 @@ function coreQuizStart(words, stage) {
 }
 const coreSay = () => {
   const q = CORE.q;
-  if (q && S.set.autoSpeak && q.list[q.i]) speak(q.list[q.i].r, "ja");
+  if (q && q.qt === "m" && S.set.autoSpeak && q.list[q.i]) speak(q.list[q.i].r, "ja");
+  if (q && q.qt === "w") coreFocus();
 };
 function coreOpts(w) {
   const q = CORE.q;
+  if (q.qt === "s" && !q.opts.has(w)) {
+    const near = q.list.concat(coreWords()).filter((x, i, a) => x !== w && x.ex && x.ex !== w.ex && a.indexOf(x) === i);
+    const picks = [];
+    for (const x of shuffle(near.slice(0, 40))) {
+      if (picks.length === 3) break;
+      if (!picks.some((p) => p.ex === x.ex)) picks.push(x);
+    }
+    q.opts.set(w, shuffle([w, ...picks].map((x) => ({ t: x.ex, rd: x.exr, ja: true, ok: x === w }))));
+  }
+  if (q.qt === "j" && !q.opts.has(w)) {
+    const m0 = w.m[0];
+    const ok = (x) => x !== w && x.m[0] !== m0 && x.r !== w.r;
+    const same = coreWords().filter((x) => ok(x) && x.cats[0] === w.cats[0]);
+    const pool = same.length >= 3 ? same : coreWords().filter(ok);
+    const picks = [];
+    for (const x of shuffle(pool.slice())) {
+      if (picks.length === 3) break;
+      if (!picks.some((p) => p.r === x.r || p.m[0] === x.m[0])) picks.push(x);
+    }
+    q.opts.set(
+      w,
+      shuffle([w, ...picks].map((x) => ({ t: S.set.kanji ? x.w : x.r, rd: S.set.kanji && x.w !== x.r ? x.r : "", ja: true, ok: x === w })))
+    );
+  }
   if (!q.opts.has(w)) {
     const m0 = w.m[0];
     const same = coreWords().filter((x) => x !== w && x.m[0] !== m0 && x.cats[0] === w.cats[0]);
@@ -16157,20 +16271,25 @@ function coreOpts(w) {
 }
 function coreQuizHTML() {
   const q = CORE.q, w = q.list[q.i];
-  const opts = coreOpts(w);
+  const typing = q.qt === "w";
+  const opts = typing ? [] : coreOpts(w);
   const ans = q.picked !== null;
+  const hint = [...toHira(w.r)];
   const firstN = Object.values(q.first).filter(Boolean).length;
   return `<div class="core-head"><button type="button" class="link" data-co="home">← 그만하기</button><b>${q.stage >= 0 ? `${q.stage + 1}단계 퀴즈` : "복습"}</b><span class="note num">${q.i + (ans ? 1 : 0)} / ${q.list.length + q.again.length}</span></div>
-    <div class="card core-card" data-mark="${ans ? opts[q.picked].ok ? "ok" : "ng" : ""}">
-      <span class="cat">${q.i >= q.base ? "틀린 단어 다시 한 번" : "무슨 뜻일까요?"}</span>
-      <div class="tz wide"><span class="word" lang="ja" ${w.w !== w.r ? `data-rd="${esc(w.r)}"` : ""} style="font-size:${wordSize(S.set.kanji ? w.w : w.r)}px">${esc(S.set.kanji ? w.w : w.r)}</span></div>
-      ${hasTTS ? `<div class="row" style="justify-content:center"><button type="button" class="spk" data-speak="${esc(w.r)}" data-lang="ja">${SPK_ICON}듣기</button></div>` : ""}
+    <div class="card core-card" data-mark="${ans ? q.ok ? "ok" : "ng" : ""}">
+      <span class="cat">${q.i >= q.base ? "틀린 단어 다시 한 번" : q.qt === "j" || typing ? "일본어로 뭐라고 할까요?" : q.qt === "s" ? "이 문장을 일본어로 하면?" : "무슨 뜻일까요?"}</span>
+      ${q.qt === "j" || typing ? `<p class="core-ko">${esc(w.m.slice(0, 2).join(", "))}</p>${w.n ? `<p class="note" style="margin:0">${esc(w.n)}</p>` : ""}` : q.qt === "s" ? `<p class="core-ko s">${esc(w.exko)}</p><p class="note" style="margin:0">힌트: ${esc(w.m[0])}</p>` : `<div class="tz wide"><span class="word" lang="ja" ${w.w !== w.r ? `data-rd="${esc(w.r)}"` : ""} style="font-size:${wordSize(S.set.kanji ? w.w : w.r)}px">${esc(S.set.kanji ? w.w : w.r)}</span></div>
+      ${hasTTS ? `<div class="row" style="justify-content:center"><button type="button" class="spk" data-speak="${esc(w.r)}" data-lang="ja">${SPK_ICON}듣기</button></div>` : ""}`}
     </div>
-    <div class="opts">${opts.map((o, i) => {
+    ${typing ? ans ? `<p class="core-mine ${q.ok ? "ok" : "ng"}"><small>내 답</small><b data-nopr>${esc(q.typed || "(모르겠어요)")}</b>${q.ok ? "⭕" : "❌"}</p>${q.ok && q.typedR && !q.typedR.exact && !q.typedR.ko ? `<p class="note">맞았어요! 길게 읽는 소리까지 쓰면 <b class="mono">${esc(romaji(w.r))}</b></p>` : ""}${q.ok && q.typedR && q.typedR.ko ? `<p class="note">맞았어요! 한글 발음은 비슷하게 적은 거라 소리로 꼭 확인해 보세요.</p>` : ""}` : `<form class="core-type" data-cotype autocomplete="off"><input id="coreIn" type="text" inputmode="text" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="예: anata · あなた · 아나타" aria-label="일본어 발음 쓰기"><button type="submit" class="btn primary">확인</button></form>
+      <div class="core-type-act">${q.hint ? `<span class="note">힌트: <b lang="ja" data-nopr>${esc(hint[0])}</b>${"○".repeat(Math.max(0, hint.length - 1))} (${hint.length}글자)</span>` : '<button type="button" class="link" data-co="hint">힌트</button>'}<button type="button" class="link" data-co="giveup">모르겠어요</button></div>
+      <p class="note" style="margin:0">로마자(anata), 히라가나(あなた), 한글 발음(아나타) 중 편한 걸로 쓰세요.</p>` : ""}
+    <div class="opts" ${typing ? "hidden" : ""}>${opts.map((o, i) => {
     const st = ans ? o.ok ? "ok" : i === q.picked ? "ng" : "dim" : "";
-    return `<button type="button" class="opt" data-co="pick" data-i="${i}" ${st ? `data-state="${st}"` : ""} ${ans ? 'aria-disabled="true"' : ""}><span class="n">${i + 1}</span><span class="ko-opt">${esc(o.t)}</span></button>`;
+    return `<button type="button" class="opt" data-co="pick" data-i="${i}" ${st ? `data-state="${st}"` : ""} ${ans ? 'aria-disabled="true"' : ""}><span class="n">${i + 1}</span>${o.ja ? `<span class="jp${q.qt === "s" ? " s" : ""}" lang="ja" ${o.rd ? `data-rd="${esc(o.rd)}"` : ""}>${esc(o.t)}</span>` : `<span class="ko-opt">${esc(o.t)}</span>`}</button>`;
   }).join("")}</div>
-    ${ans ? `<div class="fb-box ${opts[q.picked].ok ? "ok" : "ng"}"><p class="fb-sub" style="color:var(--ink)"><b>${esc(w.m.join(", "))}</b>${w.n ? ` · ${esc(w.n)}` : ""}</p>
+    ${ans ? `<div class="fb-box ${q.ok ? "ok" : "ng"}">${q.qt !== "m" ? `<div class="fb-line"><span class="jp" lang="ja" style="font-size:22px" ${w.w !== w.r ? `data-rd="${esc(w.r)}"` : ""}>${esc(w.w)}</span>${spkBtn(w.r)}</div>` : ""}<p class="fb-sub" style="color:var(--ink)"><b>${esc(w.m.join(", "))}</b>${w.n ? ` · ${esc(w.n)}` : ""}</p>
         ${w.ex ? `<div class="ex"><p class="ex-jp" lang="ja" data-rd="${esc(w.exr)}">${esc(w.ex)}</p><p class="ex-ko">${esc(w.exko || "")}</p>${spkBtn(w.ex, "예문 듣기")}</div>` : ""}</div>
         <div class="fb-actions"><button type="button" class="btn primary" data-co="next" style="width:100%">${q.i + 1 >= q.list.length && !q.again.length ? "결과 보기" : "다음"}</button></div>` : ""}
     <p class="note" style="text-align:center">처음에 맞힌 단어 ${firstN}개 · 틀린 단어는 끝에 한 번 더 나와요</p>`;
@@ -16178,8 +16297,13 @@ function coreQuizHTML() {
 function corePick(i) {
   const q = CORE.q;
   if (!q || q.picked !== null) return;
-  const w = q.list[q.i], ok = coreOpts(w)[i].ok;
-  q.picked = i;
+  const w = q.list[q.i];
+  coreAnswer(w, coreOpts(w)[i].ok, i);
+}
+function coreAnswer(w, ok, picked) {
+  const q = CORE.q;
+  q.picked = picked;
+  q.ok = ok;
   if (q.first[w.key] === void 0) {
     q.first[w.key] = ok;
     record(w.key, ok);
@@ -16187,12 +16311,19 @@ function corePick(i) {
   } else if (ok) sfx("ok");
   if (!ok) q.again.push(w);
   coreDraw();
-  if (S.set.autoSpeak && ok && w.ex) speak(w.ex, "ja");
+  if (S.set.autoSpeak) {
+    if (q.qt === "j" || q.qt === "w") speak(w.r, "ja");
+    else if (q.qt === "s") speak(w.ex, "ja");
+    else if (ok && w.ex) speak(w.ex, "ja");
+  }
 }
 function coreNext() {
   const q = CORE.q;
   if (!q) return;
   q.picked = null;
+  q.typed = "";
+  q.typedR = null;
+  q.hint = false;
   q.i++;
   if (q.i >= q.list.length && q.again.length) {
     q.again.forEach((w) => q.opts.delete(w));
@@ -16230,6 +16361,7 @@ function coreDoneHTML() {
       <p class="num" style="font-size:28px;margin:4px 0">${q.right} / ${q.n}</p>
       <p class="note">처음에 맞힌 개수예요. 틀린 단어는 다시 풀어서 모두 맞혔어요.${missed.length ? " 아래 단어는 복습에 먼저 나와요." : ""}</p>
       ${missed.length ? `<div class="cd-miss">${missed.map((w) => `<span><b lang="ja" class="jp">${esc(w.w)}</b><small>${esc(w.m[0])}</small></span>`).join("")}</div>` : ""}
+      ${q.stage >= 0 ? `<div class="cd-more"><small>같은 단어를 다른 방식으로</small><div class="row">${CORE_QT.filter((t) => t[0] !== q.qt).map(([k, l]) => `<button type="button" class="btn" data-co="qt" data-qt="${k}" data-go style="flex:1">${l}</button>`).join("")}</div></div>` : ""}
       <div class="row" style="margin-top:10px">${nextOk ? `<button type="button" class="btn primary" data-co="learn" style="flex:1">다음 단계: ${c.pos + 1}단계 →</button>` : ""}<button type="button" class="btn" data-co="home" style="flex:1">기초 단어 1000 홈</button></div>
       ${nextOk ? '<p class="note">하루 한 단계(20개)가 적당해요. 내일 복습할 단어와 함께 이어서 해요.</p>' : ""}
     </div>`;
@@ -16349,6 +16481,12 @@ document.getElementById("searchBtn").addEventListener("click", openSearch);
 
 "use strict";
 const WHATS_NEW = [
+  {
+    v: 23,
+    ja: true,
+    t: "뜻 보고 일본어로 말하기",
+    d: "기초 단어 1000 퀴즈에 방식이 생겼어요. 한국어 뜻을 보고 일본어(발음)를 고르거나 직접 써 보고(로마자·가나·한글 발음 다 돼요), 한국어 문장을 보고 일본어 예문을 골라요. 회화에서 떠올리는 연습이에요."
+  },
   {
     v: 22,
     ja: true,
@@ -16540,7 +16678,7 @@ const WHATS_NEW = [
   { v: 10, t: "플래시카드", d: "배우기 탭. 넘기면서 알아요 / 몰라요만 눌러요." },
   { v: 10, t: "단어장 공유", d: "자료 탭 → 단어장에서 링크로 친구에게 보내요." }
 ];
-const WN_LATEST = 22;
+const WN_LATEST = 23;
 function whatsNew10(since) {
   const ja = S.lang === "ja";
   const items = WHATS_NEW.filter((x) => x.v > (since || 9) && (x.ja === void 0 || x.ja === ja) && (!x.ai || aiOn()));
